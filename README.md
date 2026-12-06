@@ -1,116 +1,117 @@
-# big-data
+# Wikipedia Pageviews Analytics
 
-Course project ("polytech big-data"): an extensible Spark pipeline that answers research questions about Wikipedia pageview traffic by joining Wikimedia's public dumps. Grading emphasis is on software engineering quality and extensibility: answering a new question, or plugging in a new data source, should mean adding one file, not touching what already works.
+Spark pipeline for analysing Wikipedia article traffic from Wikimedia dumps.
+It downloads source data, builds Parquet tables, and produces Vega-Lite chart
+specifications for these questions:
 
-## Research questions
+1. Traffic by category and hour of day.
+2. Traffic spikes and mentions in "In the news".
+3. Traffic decay after a peak.
+4. Relationship of article length and revision count to traffic.
+5. Traffic by day of week.
 
-1. Traffic distribution by topic/category × time of day
-2. Traffic spikes and correlation with news events
-3. Decay speed after a peak: event articles vs. evergreen articles
-4. Correlation of article length / revision count with pageview volume
-5. Traffic by day of week (weekday/weekend), by topic
+The project has two profiles: `config.yaml` for Simple English Wikipedia and
+`config.enwiki.yaml` for English Wikipedia. The English profile needs more
+disk, memory, and time; it is required for Q2 because Simple English has no
+maintained "In the news" page.
 
-## Status
+## Use
 
-All five questions and all three source modules (`pageviews`, `page_dump`, `mediawiki_history`) are implemented in `src/` per `docs/arch/layered-design.md`, and run end-to-end against real downloaded data: `just pipeline::all` produces `data/gold/<wiki>/*.json`, one Vega-Lite chart spec per question.
+The published image is `ghcr.io/coding-seal/big-data`. It contains the
+application and dependencies, but not Wikimedia data. Docker is sufficient;
+replace `docker` with `podman` if preferred.
 
-Two profiles ship: `config.yaml` (Simple English, small and fast) and `config.enwiki.yaml` (English Wikipedia). Q2 only produces signal on the latter, because simplewiki has no maintained "In the news" page (`docs/sources/wikinews-itn.md`).
+Run the default Simple English profile:
 
-Known limits of the *results*, as opposed to the code: `category_dim` is raw MediaWiki categories, which are maintenance-tag dominated, so Q1's "topics" aren't really topics until a Wikidata-backed `topic_dim` lands. See `tasks.md` for what's next.
-
-## Repo layout
-
-```
-src/
-  pipeline/  -- bronze -> silver -> gold, plus SparkSession bootstrap, chart-spec building, logging setup
-  config/    -- typed config.yaml loading (dataclasses, not raw dicts)
-  sources/   -- one module per raw dataset: describe() / download() / to_silver(), plus retry-aware HTTP fetch and the MySQL dump parser
-  questions/ -- one module per research question: required_tables() / run(), plus redirect-aware page resolution and category filtering
-  run.py     -- CLI: download / build-silver / run-question / build-gold
-config.yaml         -- default profile: wiki, date range, storage root, chart types
-config.enwiki.yaml  -- English Wikipedia profile (`--config`, see below)
-justfile            -- entry point only; recipes live in just/
-just/
-  pipeline.just     -- the pipeline as a just module: `just pipeline::download/build-silver/gold/all`, runs inside a container
-  docker.just       -- container orchestration as a just module: `just docker::build/run/dev`, runs on the host
-Dockerfile          -- distributable image: bakes in the pipeline, default CMD runs `just pipeline::all`
-Dockerfile.dev      -- dev environment: toolchain only, repo bind-mounted (`just docker::dev`)
-data/        -- bronze/ (shared raw downloads), silver/<wiki>/, gold/<wiki>/
-results/     -- committed publication artifacts, separate from the data lake
-  site/      -- static GitHub Pages bundle generated from gold JSON
-  enwiki-monthly-results-2026-12-02/ -- archived chart inputs used by the site
-docs/
-  sources/   -- one file per Wikimedia dataset (location, format, size, description)
-  arch/      -- system architecture, one file per concern (see docs/arch/README.md)
-AGENTS.md    -- shared instructions for coding agents (Claude/Codex/opencode)
-CLAUDE.md    -- imports AGENTS.md for Claude Code
-pyproject.toml / uv.lock  -- uv-managed Python deps
+```sh
+docker run --rm \
+  -v "$(pwd)/data:/app/data" \
+  ghcr.io/coding-seal/big-data:latest
 ```
 
-See [`docs/arch/README.md`](docs/arch/README.md) for the full design (source/question module contracts, the silver schema, what was deliberately left out) and [`docs/sources/README.md`](docs/sources/README.md) for the Wikimedia datasets involved.
+Run the English Wikipedia profile:
 
-## Environment
+```sh
+docker run --rm \
+  -e BIG_DATA_CONFIG=config.enwiki.yaml \
+  -e SPARK_DRIVER_MEMORY=6g \
+  -v "$(pwd)/data:/app/data" \
+  ghcr.io/coding-seal/big-data:latest
+```
 
-Python dependency management is [uv](https://docs.astral.sh/uv/) (`pyproject.toml` / `uv.lock`) throughout. Python is pinned to 3.11, since newer Pythons break PySpark 3.5.1's `cloudpickle` serialization. Spark also needs a real JDK 17 on `PATH`.
+Both commands run `download`, `build-silver`, and `build-gold`. Downloads and
+generated data persist in `./data/`; chart specifications are written to
+`data/gold/<wiki>/`.
 
-### Containers (recommended)
+The image is published automatically on pushes to `master` as `latest`. A tag
+such as `v1.2.3` additionally publishes `v1.2.3`, `1.2.3`, `1.2`, and `1`.
+The GitHub Container Registry package must be public for anonymous pulls.
 
-`Dockerfile` and `Dockerfile.dev` build that same JDK 17 + uv + Python 3.11 environment into an image, so nobody needs a local JDK/uv install. Either Docker or Podman works; the `just` recipes below detect whichever is on `PATH`.
+## Development
 
-To run the pipeline and get results, with no build step of your own beyond the image:
+### Container workflow
+
+Requires Docker or Podman and [just](https://just.systems/).
+
+Build and run the distributable image from the checkout:
 
 ```sh
 just docker::build
 just docker::run
-# equivalent to: docker build -t big-data . && docker run --rm -v "$(pwd)/data:/app/data" big-data
 ```
 
-Results land in `./data/gold/<wiki>/*.json` on the host. Override the profile the same way as a local run, e.g. `BIG_DATA_CONFIG=config.enwiki.yaml just docker::run` (set `SPARK_DRIVER_MEMORY=6g` in your shell first for the enwiki profile; both are passed through automatically). This has to be an env var, not a `just config=... ` override — `just` doesn't carry CLI variable overrides across a module boundary (`pipeline.just`'s `config` isn't visible to an override issued at the root), so `pipeline.just` reads `$BIG_DATA_CONFIG` instead.
-
-For active development, `just docker::dev` instead starts a long-lived container with the toolchain only (no code baked in) and the repo bind-mounted, so edits on the host take effect immediately, then attaches a shell:
+Start a development shell with the checkout bind-mounted:
 
 ```sh
 just docker::dev
 ```
 
-`.venv` lives in a named volume kept across restarts, synced once per container start, so `just pipeline::download` / `just pipeline::build-silver` / `just pipeline::question <name>` work inside exactly like a local `uv` shell. These recipes check that they're actually running inside a container and refuse otherwise (`/.dockerenv` or `/run/.containerenv` must exist) — see "Without containers" below for running the same commands outside one.
-
-### Without containers
-
-Install `uv`, [`just`](https://just.systems/), and a JDK 17 yourself (`JAVA_HOME` set, `java` on `PATH`) — this repo doesn't automate that part outside a container. `pipeline.just`'s recipes are meant to run inside a container and refuse otherwise, so call `src/run.py` directly instead of going through `just`:
+Inside that shell, use the pipeline recipes:
 
 ```sh
-uv sync      # fetches Python 3.11 itself if it's not already installed
+just pipeline::download
+just pipeline::build-silver
+just pipeline::gold
+just pipeline::question q1_topic_time
+just pipeline::site
+```
+
+Set `BIG_DATA_CONFIG=config.enwiki.yaml` before a command to use English
+Wikipedia. Set `SPARK_DRIVER_MEMORY=6g` for that profile.
+
+### Local workflow
+
+Without containers, install `uv` and JDK 17. Python 3.11 is pinned by
+`pyproject.toml` and provisioned by `uv`.
+
+```sh
+uv sync
 uv run python3 src/run.py download
 uv run python3 src/run.py build-silver
-uv run python3 src/run.py run-question q1_topic_time
+uv run python3 src/run.py build-gold
+uv run python3 src/run.py build-site
 ```
 
-To run the English Wikipedia profile instead, point every command at the other config: no code changes needed, and the (large) hourly pageviews files are shared with the default profile rather than downloaded twice:
+Use the English profile by adding `--config config.enwiki.yaml` before the
+command, for example:
 
 ```sh
-uv run python3 src/run.py --config config.enwiki.yaml download
+SPARK_DRIVER_MEMORY=6g uv run python3 src/run.py \
+  --config config.enwiki.yaml build-gold
 ```
 
-## Site
+`build-site` turns existing `data/gold/<wiki>/*.json` files into the committed
+static site in `results/site/`. GitHub Pages deploys that directory after a
+push to `master`.
 
-`just pipeline::site` (or `uv run python3 src/run.py build-site`) renders every
-profile's already-built `data/gold/<wiki>/*.json` into `results/site/`, with
-each chart captioned with its window/wiki/denominator. If `site_content.yaml`
-names a monthly result archive, it also creates one static page per archived
-month under `results/site/monthly/`. No Spark involved, so it's fast and doesn't need a
-container. Run `just pipeline::gold` first.
+## Project Structure
 
-`results/site/` is committed (unlike `data/`, which is gitignored and multi-GB) and
-published by `.github/workflows/pages.yml` on push to `master`. Regenerate and
-commit `results/site/` after any gold rebuild, then push, to update the published
-charts. One-time setup: repo Settings -> Pages -> "Build and deployment" ->
-Source: "GitHub Actions".
+- `src/sources/`: download and parse Wikimedia datasets.
+- `src/pipeline/`: bronze, silver, gold, Spark, and static-site stages.
+- `src/questions/`: one module per research question.
+- `config*.yaml`: wiki and time-window profiles.
+- `data/`: local bronze, silver, and gold data; ignored by Git.
+- `results/site/`: committed static result site.
 
-## Agentic development
-
-This repo is set up to be worked on by multiple coding agents:
-
-- `AGENTS.md` is the canonical instruction file (environment, conventions, known gotchas), read natively by Codex CLI and opencode.
-- `CLAUDE.md` imports it for Claude Code.
-- `.agents/skills/` has project skills for keeping `AGENTS.md` and `docs/arch/` well-maintained, launching/diagnosing Spark runs, and validating a question's output before reporting it.
+See [`docs/arch/README.md`](docs/arch/README.md) for the architecture and
+[`docs/sources/README.md`](docs/sources/README.md) for source datasets.
