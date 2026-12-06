@@ -18,14 +18,15 @@ Last updated: 2026-11-12.
 
    Run one Spark session at a time — the box is 15GB and an enwiki job holds ~6.8GB.
 
-4. **Push `site/` and flip the GitHub Pages toggle.** The site generator, workflow, and content are built (see "Resolved" below) but `site/` hasn't been pushed yet, and the one-time repo Settings → Pages → Source: "GitHub Actions" switch hasn't been flipped. Until both happen there's a workflow file and a local directory, not a published site.
+4. **Push `results/site/` and flip the GitHub Pages toggle.** The site generator, workflow, and content are built (see "Resolved" below) but `results/site/` hasn't been pushed yet, and the one-time repo Settings → Pages → Source: "GitHub Actions" switch hasn't been flipped. Until both happen there's a workflow file and a local directory, not a published site.
 
 ## Resolved (2026-11-12)
 
 - **Q2's news test can now say "no".** `NEWS_MATCHED` requires a nearby ITN edit whose comment `[[links]]` the spiking article by title, not just a timestamp within ±24h. Verified on the enwiki week: all 20 top spikes now read `NEWS_ABSENT`, and independently re-checking every linked title across the *entire* downloaded ITN history (not just the ±24h window) confirms this isn't a matching bug — only one of the 20 (`78th_Primetime_Emmy_Awards`) was ever linked at all, 5 days after its spike.
 - **Q3 now ranks by `peak / avg`, not absolute `peak_views`.** Verified on the enwiki week: `Main_Page` and the `2014_European_Parliament_election` scraper traffic are both gone from the top 10, replaced by `Indian_Institutes_of_Technology` and `Peccary` — exactly the pages the old ranking was excluding (see the now-removed item 2's measurement, still in git history).
 - **`Living_people` excluded from Q1b.** `questions/categories.py::ADMINISTRATIVE_CATEGORIES` is a one-entry explicit list, anti-joined alongside `hidden_category_dim`. It's metadata (every biography of a living person carries it) rather than a subject, same editorial judgement the old name-regex made, now scoped to one named entry instead of 43 patterns. Verified on both profiles.
-- **GitHub Pages site built.** `pipeline/site.py` (+ `build-site` subcommand, `just pipeline::site`) renders every `config*.yaml` profile's `data/gold/<wiki>/*.json` into a committed `site/` — one page, one section per wiki, vega-embed from CDN, each chart captioned with its window (read from the config, not hardcoded) and a denominator/caveat line. `.github/workflows/pages.yml` deploys `site/` on push to `master`. Not yet pushed — see item 4 above.
+- **GitHub Pages site built.** `pipeline/site.py` (+ `build-site` subcommand, `just pipeline::site`) renders every `config*.yaml` profile's `data/gold/<wiki>/*.json` into committed `results/site/` — one page, one section per wiki, vega-embed from CDN, each chart captioned with its window (read from the config, not hardcoded) and a denominator/caveat line. `.github/workflows/pages.yml` deploys `results/site/` on push to `master`. Not yet pushed — see item 4 above.
+- **Monthly enwiki archive added to the GitHub Pages build.** `site_content.yaml` names the archived result directory under `results/`, and `pipeline/site.py` copies and formats its Vega-Lite files alongside current gold output. The root page links to one static `results/site/monthly/YYYY-MM/` page per month, so every chart is linkable and only the selected month loads. The archive snapshot itself remains an untracked directory until committed.
 
 ## Validated (enwiki, 2026-09-14..20, don't re-derive)
 

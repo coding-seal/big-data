@@ -1,0 +1,206 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "page_title": "Blog",
+        "ts": "2026-04-29T12:00:00",
+        "views": 113100,
+        "avg_views": 175.66666666666666,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Artemis_II",
+        "ts": "2026-04-01T23:00:00",
+        "views": 94565,
+        "avg_views": 2171.976388888889,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_Hungarian_parliamentary_election",
+        "ts": "2026-04-12T21:00:00",
+        "views": 78326,
+        "avg_views": 1424.9472222222223,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_Hungarian_parliamentary_election",
+        "ts": "2026-04-12T20:00:00",
+        "views": 77260,
+        "avg_views": 1424.9472222222223,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Randy_Alcorn",
+        "ts": "2026-04-23T17:00:00",
+        "views": 67020,
+        "avg_views": 301.0382513661202,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Mary_Ajami",
+        "ts": "2026-04-24T09:00:00",
+        "views": 66465,
+        "avg_views": 783.4,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Hell's_Kitchen_(American_TV_series)_season_9",
+        "ts": "2026-04-23T01:00:00",
+        "views": 65855,
+        "avg_views": 166.44017725258493,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Bethlehem,_Pennsylvania",
+        "ts": "2026-04-05T11:00:00",
+        "views": 64514,
+        "avg_views": 97.70944992947814,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Pigeon_Creek,_Ohio",
+        "ts": "2026-04-22T09:00:00",
+        "views": 63106,
+        "avg_views": 1462.5714285714287,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_Hungarian_parliamentary_election",
+        "ts": "2026-04-12T19:00:00",
+        "views": 60652,
+        "avg_views": 1424.9472222222223,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Content_management_system",
+        "ts": "2026-04-26T17:00:00",
+        "views": 60615,
+        "avg_views": 95.50277777777778,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Bogong_High_Plains",
+        "ts": "2026-04-25T01:00:00",
+        "views": 60038,
+        "avg_views": 786.6440677966102,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Bomis",
+        "ts": "2026-04-21T17:00:00",
+        "views": 58855,
+        "avg_views": 192.31349206349208,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Dacre_railway_station",
+        "ts": "2026-04-13T09:00:00",
+        "views": 57105,
+        "avg_views": 2432.279069767442,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "The_Mikado_(1967_film)",
+        "ts": "2026-04-10T01:00:00",
+        "views": 56854,
+        "avg_views": 479.9325153374233,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Kitione_Lave",
+        "ts": "2026-04-27T01:00:00",
+        "views": 56708,
+        "avg_views": 1016.2207792207793,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Jordanian_Third_Division_League",
+        "ts": "2026-04-25T17:00:00",
+        "views": 56293,
+        "avg_views": 1090.3142857142857,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Nahui_Ollin",
+        "ts": "2026-04-17T04:00:00",
+        "views": 56125,
+        "avg_views": 16493.173852573018,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Scosthrop",
+        "ts": "2026-04-06T01:00:00",
+        "views": 55900,
+        "avg_views": 2230.641025641026,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Teddy_Walton",
+        "ts": "2026-04-10T09:00:00",
+        "views": 55858,
+        "avg_views": 607.4794520547945,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "ts",
+      "type": "temporal",
+      "title": "Spike hour"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "news_match",
+      "type": "nominal",
+      "sort": [
+        "near an ITN edit",
+        "no ITN edit nearby",
+        "no ITN data for this hour"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "page_title"
+      },
+      {
+        "field": "ts"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "hours_from_nearest_news"
+      }
+    ]
+  },
+  "title": "q2_spikes_news"
+}

@@ -1,0 +1,206 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "page_title": "Government_of_Pakistan",
+        "ts": "2026-06-28T04:00:00",
+        "views": 86467,
+        "avg_views": 134.70212765957447,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_FIFA_World_Cup",
+        "ts": "2026-06-27T06:00:00",
+        "views": 79804,
+        "avg_views": 10041.029166666667,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Cape_Verde",
+        "ts": "2026-06-15T18:00:00",
+        "views": 69862,
+        "avg_views": 1152.8513888888888,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_FIFA_World_Cup",
+        "ts": "2026-06-26T22:00:00",
+        "views": 63556,
+        "avg_views": 10041.029166666667,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_FIFA_World_Cup",
+        "ts": "2026-06-28T05:00:00",
+        "views": 62941,
+        "avg_views": 10041.029166666667,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_FIFA_World_Cup",
+        "ts": "2026-06-28T02:00:00",
+        "views": 62417,
+        "avg_views": 10041.029166666667,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Cura\u00e7ao",
+        "ts": "2026-06-14T18:00:00",
+        "views": 61492,
+        "avg_views": 885.8069444444444,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_FIFA_World_Cup",
+        "ts": "2026-06-26T05:00:00",
+        "views": 58525,
+        "avg_views": 10041.029166666667,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Oliver_Tree",
+        "ts": "2026-06-14T19:00:00",
+        "views": 56741,
+        "avg_views": 1212.0805555555555,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "M1G",
+        "ts": "2026-06-14T01:00:00",
+        "views": 55136,
+        "avg_views": 1435.4074074074074,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Parachernes_virginicus",
+        "ts": "2026-06-14T17:00:00",
+        "views": 54761,
+        "avg_views": 2636.689655172414,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Dmitry_Shuvayev",
+        "ts": "2026-06-18T17:00:00",
+        "views": 53553,
+        "avg_views": 723.9719626168225,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Geheimrat_Dr._Oldenburg",
+        "ts": "2026-06-11T09:00:00",
+        "views": 53240,
+        "avg_views": 1502.359375,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Royal_Regiment_of_Wales",
+        "ts": "2026-06-17T09:00:00",
+        "views": 52827,
+        "avg_views": 296.38490566037734,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Bypass_Road_(film)",
+        "ts": "2026-06-10T17:00:00",
+        "views": 52654,
+        "avg_views": 507.65989847715736,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Oliver_Tree",
+        "ts": "2026-06-14T20:00:00",
+        "views": 52648,
+        "avg_views": 1212.0805555555555,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Tellement_proches",
+        "ts": "2026-06-18T01:00:00",
+        "views": 52486,
+        "avg_views": 981.5316455696203,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Duncan_Forbes,_3rd_of_Culloden",
+        "ts": "2026-06-05T09:00:00",
+        "views": 51923,
+        "avg_views": 1347.2028985507247,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Quisqualic_acid",
+        "ts": "2026-06-04T17:00:00",
+        "views": 51548,
+        "avg_views": 618.4871794871794,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Cape_Verde",
+        "ts": "2026-06-15T17:00:00",
+        "views": 51466,
+        "avg_views": 1152.8513888888888,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "ts",
+      "type": "temporal",
+      "title": "Spike hour"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "news_match",
+      "type": "nominal",
+      "sort": [
+        "near an ITN edit",
+        "no ITN edit nearby",
+        "no ITN data for this hour"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "page_title"
+      },
+      {
+        "field": "ts"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "hours_from_nearest_news"
+      }
+    ]
+  },
+  "title": "q2_spikes_news"
+}

@@ -13,16 +13,108 @@
 
 page:
   title: "Трафик просмотров Википедии: находки"
-  heading: "Трафик просмотров Википедии: находки"
-  subtitle_html: >-
-    Spark-пайплайн по открытым дампам Wikimedia. Код:
-    <a href="https://github.com/Coding-Seal/big-data">Coding-Seal/big-data</a>.
-  intro_html: >-
-    Пять вопросов (Q1-Q5) про трафик просмотров, посчитанные на двух вики ниже;
-    у каждого графика — своя оговорка о том, что число покрывает и чего нет.
-  footer: >-
-    Под каждым графиком есть строка с оговоркой: что именно считают его числа
-    и чего они не покрывают. Прочитайте её, прежде чем цитировать число.
+  heading: "Анализ трафика Википедии"
+  footer_html: >-
+    <a href="https://github.com/Coding-Seal/big-data">Код проекта на GitHub</a>
+    · <a href="https://github.com/Coding-Seal/big-data/tree/master/docs/sources">Источники данных</a>
+    · <a href="https://dumps.wikimedia.org/">Wikimedia Dumps</a>
+  project:
+    about_title: "О проекте"
+    about: >-
+      Исследование просмотров статей Википедии на Spark. Пайплайн скачивает
+      открытые дампы Wikimedia, приводит их к таблицам и строит интерактивные
+      графики для исследовательских вопросов.
+    questions_title: "Исследовательские вопросы"
+    questions:
+      - "Q1: как просмотры распределяются между категориями и часами суток?"
+      - "Q2: связаны ли всплески просмотров с новостями?"
+      - "Q3: как затухает интерес после пикового часа?"
+      - "Q4: как длина и число правок статьи связаны с просмотрами?"
+      - "Q5: меняется ли трафик по дням недели?"
+    data_title: "Данные и метод"
+    data_html: >-
+      Используются почасовые pageviews, дампы страниц и перенаправлений,
+      история правок и данные блока In the news. Подробнее: <a href="https://github.com/Coding-Seal/big-data/tree/master/docs/sources">источники данных</a>.
+    results_title: "Результаты"
+    results_html: >-
+      Откройте нужную Википедию и период в меню слева. Для английской Википедии
+      доступны последняя неделя и сохранённые помесячные результаты.
+
+monthly_archive:
+  source_dir: "results/enwiki-monthly-results-2026-12-02"
+  heading: "Английская Википедия: помесячные результаты"
+  intro: >-
+    Снимок расчётов на 2 декабря 2026 года. Каждый месяц открывается отдельной
+    ссылкой: полностью готовы шесть месяцев, за апрель сохранена часть результатов.
+  caveat: >-
+    Просмотры с компьютеров сопоставлены со статьями английской Википедии;
+    просмотры перенаправлений зачислены соответствующей статье. В данных могут
+    присутствовать автоматические просмотры. Неполные месяцы показывают только
+    сохранённые графики.
+  # Ручные подписи под графиками за месяц. Заполните строку своим текстом;
+  # пустая строка на сайте не показывается. Ключи соответствуют именам
+  # файлов результатов без расширения .json.
+  captions:
+    "2026-10":
+      q1_topic_time: ""
+      q1b_topic_time_filtered: ""
+      q2_spikes_news: ""
+      q3_decay: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
+    "2026-09":
+      q1_topic_time: ""
+      q1b_topic_time_filtered: ""
+      q2_spikes_news: ""
+      q3_decay: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
+    "2026-08":
+      q1_topic_time: ""
+      q1b_topic_time_filtered: ""
+      q2_spikes_news: ""
+      q3_decay: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
+    "2026-07":
+      q1_topic_time: ""
+      q1b_topic_time_filtered: ""
+      q2_spikes_news: ""
+      q3_decay: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
+    "2026-06":
+      q1_topic_time: ""
+      q1b_topic_time_filtered: ""
+      q2_spikes_news: ""
+      q3_decay: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
+    "2026-05":
+      q1_topic_time: ""
+      q1b_topic_time_filtered: ""
+      q2_spikes_news: ""
+      q3_decay: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
+    "2026-04":
+      q2_spikes_news: ""
+      q4_length_revisions: ""
+      q4b_length_no_mainpage: ""
+      q5_weekday: ""
+      q5b_weekday_no_mainpage: ""
 
 # wiki (config.yaml's `wiki:` value) -> display label for that section's <h2>.
 wiki_labels:

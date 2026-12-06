@@ -1,11 +1,12 @@
 """Gold charts -> a static GitHub Pages site.
 
 No backend: this copies each already-built data/gold/<wiki>/<name>.json
-into site/data/<wiki>/ (translating field titles and a few known data
-values per site_content.yaml on the way) and renders site_template.html
-(Jinja2) into site/index.html, embedding the charts client-side with
-vega-embed (CDN, no bundler, see pipeline/charts.py). Doesn't touch Spark
--- run after `build-gold`, not instead of it.
+into results/site/data/<wiki>/ (and an optional archived monthly result directory),
+translating field titles and a few known data values per site_content.yaml on
+the way, then renders site_template.html (Jinja2). The archive gets one page
+per month; charts embed client-side with vega-embed (CDN, no bundler, see
+pipeline/charts.py). Doesn't touch Spark -- run after `build-gold`, not
+instead of it.
 
 Three layers, kept separate on purpose:
   - site_content.yaml (repo root): all page/chart text -- titles,
@@ -38,7 +39,7 @@ from config import Config, load_config
 
 from .storage import REPO_ROOT
 
-SITE_DIR = REPO_ROOT / "site"
+SITE_DIR = REPO_ROOT / "results" / "site"
 GOLD_DIR = REPO_ROOT / "data" / "gold"
 CONTENT_PATH = REPO_ROOT / "site_content.yaml"
 TEMPLATE_PATH = Path(__file__).parent / "site_template.html"
@@ -70,6 +71,9 @@ MAX_CATEGORICAL = len(PALETTE_LIGHT)
 FACET_COLUMNS = 3
 FACET_WIDTH = 130
 FACET_HEIGHT = 100
+WIDE_CHARTS = {"q4_length_revisions", "q4b_length_no_mainpage"}
+WIDE_CHART_WIDTH = 500
+THREE_HOUR_TICKS = list(range(0, 24, 3))
 
 VEGA_CONFIG_LIGHT = {
     "background": "#fcfcfb",
@@ -182,6 +186,86 @@ def _facet_if_crowded(spec: dict) -> dict:
     return faceted
 
 
+def _widen_chart(spec: dict, name: str) -> dict:
+    """Give Q4's four length buckets enough horizontal room to compare."""
+    if name not in WIDE_CHARTS:
+        return spec
+    spec = dict(spec)
+    spec["width"] = WIDE_CHART_WIDTH
+    return spec
+
+
+def _format_q1_hour_axis(spec: dict, name: str) -> dict:
+    """Avoid overlapping Q1 hour labels without dropping hourly marks."""
+    if name not in {"q1_topic_time", "q1b_topic_time_filtered"}:
+        return spec
+    spec = dict(spec)
+    encoding = dict(spec["encoding"])
+    x = dict(encoding["x"])
+    x["axis"] = {
+        "values": THREE_HOUR_TICKS,
+        "labelExpr": "datum.value < 10 ? '0' + datum.value + ':00' : datum.value + ':00'",
+    }
+    encoding["x"] = x
+    spec["encoding"] = encoding
+    return spec
+
+
+def _monthly_sections(content: dict, field_titles: dict, value_translations: dict) -> dict | None:
+    """Copy an optional, self-contained monthly archive into the site.
+
+    Monthly runs are archived outside data/gold because their source window is
+    no longer the active config. The archive is still Vega-Lite output, so it
+    goes through the same display transforms as current gold charts.
+    """
+    archive = content.get("monthly_archive")
+    if not archive:
+        return None
+
+    source_dir = REPO_ROOT / archive["source_dir"]
+    if not source_dir.exists():
+        return None
+
+    questions = content.get("questions", {})
+    captions = archive.get("captions", {})
+    expected_charts = len(questions)
+    months = []
+    for month_dir in sorted((path for path in source_dir.iterdir() if path.is_dir()), reverse=True):
+        charts = []
+        for src in sorted(month_dir.glob("*.json")):
+            spec = json.loads(src.read_text())
+            spec = _translate_spec(spec, field_titles, value_translations)
+            spec = _facet_if_crowded(_format_q1_hour_axis(spec, src.stem))
+            spec = _widen_chart(spec, src.stem)
+            destination = SITE_DIR / "data" / "monthly" / month_dir.name / src.name
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_text(json.dumps(spec))
+
+            name = src.stem
+            text = questions.get(name, {})
+            chart_id = f"chart-monthly-{month_dir.name}-{name}"
+            charts.append({
+                "id": chart_id,
+                "title": text.get("title", name),
+                "short": text.get("short", name),
+                "summary": text.get("summary", ""),
+                "caption": captions.get(month_dir.name, {}).get(name, ""),
+                "caveat": text.get("caveat", ""),
+                "url": f"data/monthly/{month_dir.name}/{src.name}",
+            })
+
+        if charts:
+            months.append({
+                "id": month_dir.name,
+                "label": month_dir.name,
+                "chart_count": len(charts),
+                "expected_charts": expected_charts,
+                "charts": charts,
+            })
+
+    return {**archive, "months": months}
+
+
 def build() -> None:
     if SITE_DIR.exists():
         shutil.rmtree(SITE_DIR)
@@ -201,7 +285,6 @@ def build() -> None:
 
     profiles = _profiles()
     sections = []
-    specs: list[dict[str, str]] = []
     for wiki in wikis:
         wiki_dir = SITE_DIR / "data" / wiki
         wiki_dir.mkdir(parents=True)
@@ -211,7 +294,9 @@ def build() -> None:
         charts = []
         for src in sorted((GOLD_DIR / wiki).glob("*.json")):
             spec = json.loads(src.read_text())
-            spec = _facet_if_crowded(_translate_spec(spec, field_titles, value_translations))
+            spec = _translate_spec(spec, field_titles, value_translations)
+            spec = _facet_if_crowded(_format_q1_hour_axis(spec, src.stem))
+            spec = _widen_chart(spec, src.stem)
             (wiki_dir / src.name).write_text(json.dumps(spec))
 
             name = src.stem
@@ -220,20 +305,106 @@ def build() -> None:
             charts.append({
                 "id": chart_id,
                 "title": text.get("title", name),
+                "short": text.get("short", name),
                 "summary": text.get("summary", ""),
                 "caveat": text.get("caveat", ""),
+                "file_name": src.name,
             })
-            specs.append({"id": chart_id, "url": f"data/{wiki}/{src.name}"})
 
         sections.append({
             "id": wiki, "label": wiki_labels.get(wiki, wiki), "window": window, "charts": charts,
         })
 
+    monthly_archive = _monthly_sections(content, field_titles, value_translations)
+    navigation_months = monthly_archive["months"] if monthly_archive else []
+
+    # Weekly charts are separate pages, leaving the root page for the project
+    # overview rather than making visitors scroll through a report to find it.
+    wiki_paths = {"en": "enwiki", "simple": "simplewiki"}
+    for section in sections:
+        output_name = wiki_paths.get(section["id"], section["id"])
+        weekly_page = {
+            **content["page"],
+            "title": f"{section['label']} | {content['page']['title']}",
+            "heading": section["label"],
+            "intro_html": "",
+            "project": None,
+            "back_href": "../",
+            "back_label": "О проекте",
+            "root_prefix": "../",
+            "enwiki_href": "./" if section["id"] == "en" else "../enwiki/",
+            "simplewiki_href": "./" if section["id"] == "simple" else "../simplewiki/",
+            "period": section["window"],
+            "questions": section["charts"],
+        }
+        weekly_specs = [
+            {"id": chart["id"], "url": f"../data/{section['id']}/{chart['file_name']}"}
+            for chart in section["charts"]
+        ]
+        output_dir = SITE_DIR / output_name
+        output_dir.mkdir(parents=True, exist_ok=True)
+        (output_dir / "index.html").write_text(Template(TEMPLATE_PATH.read_text()).render(
+            page=weekly_page,
+            sections=[section],
+            monthly_archive=None,
+            navigation_months=navigation_months,
+            vega_cdn=VEGA_CDN,
+            specs_json=json.dumps(weekly_specs),
+            light_config_json=json.dumps(VEGA_CONFIG_LIGHT),
+            dark_config_json=json.dumps(VEGA_CONFIG_DARK),
+        ))
+
+    if monthly_archive:
+        for month in monthly_archive["months"]:
+            month_sections = [{
+                "id": month["id"],
+                "label": f"Английская Википедия, {month['label']}",
+                "window": f"{month['label']} (UTC)",
+                "charts": month["charts"],
+            }]
+            month_specs = [
+                {"id": chart["id"], "url": f"../../{chart['url']}"}
+                for chart in month["charts"]
+            ]
+            month_page = {
+                **content["page"],
+                "title": f"{month['label']} | {content['page']['title']}",
+                "heading": f"Английская Википедия: {month['label']}",
+                "intro_html": "Архив результатов Spark-пайплайна по открытым дампам Wikimedia.",
+                "project": None,
+                "back_href": "../../",
+                "back_label": "Все результаты",
+                "root_prefix": "../../",
+                "enwiki_href": "../../enwiki/",
+                "simplewiki_href": "../../simplewiki/",
+                "period": f"{month['label']} (UTC)",
+                "questions": month["charts"],
+            }
+            output_dir = SITE_DIR / "monthly" / month["id"]
+            output_dir.mkdir(parents=True, exist_ok=True)
+            (output_dir / "index.html").write_text(Template(TEMPLATE_PATH.read_text()).render(
+                page=month_page,
+                sections=month_sections,
+                monthly_archive=None,
+                navigation_months=navigation_months,
+                vega_cdn=VEGA_CDN,
+                specs_json=json.dumps(month_specs),
+                light_config_json=json.dumps(VEGA_CONFIG_LIGHT),
+                dark_config_json=json.dumps(VEGA_CONFIG_DARK),
+            ))
+
     html = Template(TEMPLATE_PATH.read_text()).render(
-        page=content["page"],
-        sections=sections,
+        page={
+            **content["page"],
+            "root_prefix": "",
+            "enwiki_href": "enwiki/",
+            "simplewiki_href": "simplewiki/",
+        },
+        sections=[],
+        monthly_archive=None,
+        navigation_months=navigation_months,
         vega_cdn=VEGA_CDN,
-        specs_json=json.dumps(specs),
+        specs_json="[]",
         light_config_json=json.dumps(VEGA_CONFIG_LIGHT),
         dark_config_json=json.dumps(VEGA_CONFIG_DARK),
     )

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "length_bucket": "<1KB",
+        "articles": 610675,
+        "avg_views": 16.011244933884637,
+        "pct_viewed": 0.923001596593933,
+        "avg_length": 530.6667965775576,
+        "avg_revisions": 16.400993292951796,
+        "avg_views_if_viewed": 17.346930918613193
+      },
+      {
+        "length_bucket": "1-5KB",
+        "articles": 3072862,
+        "avg_views": 61.16924352606788,
+        "pct_viewed": 0.9877485549302246,
+        "avg_length": 2863.6696633301462,
+        "avg_revisions": 38.18611631908908,
+        "avg_views_if_viewed": 61.92795040878488
+      },
+      {
+        "length_bucket": "5-20KB",
+        "articles": 2816283,
+        "avg_views": 196.6290003525924,
+        "pct_viewed": 0.9902033993032661,
+        "avg_length": 9610.675994209389,
+        "avg_revisions": 109.76754079286236,
+        "avg_views_if_viewed": 198.57435400741494
+      },
+      {
+        "length_bucket": "20KB+",
+        "articles": 760879,
+        "avg_views": 1520.1794266893949,
+        "pct_viewed": 0.993236769578343,
+        "avg_length": 45725.67680143623,
+        "avg_revisions": 589.5451103055468,
+        "avg_views_if_viewed": 1530.5307588791281
+      }
+    ]
+  },
+  "mark": "line",
+  "encoding": {
+    "x": {
+      "field": "length_bucket",
+      "type": "ordinal",
+      "title": "Article length",
+      "sort": [
+        "<1KB",
+        "1-5KB",
+        "5-20KB",
+        "20KB+"
+      ]
+    },
+    "y": {
+      "field": "avg_views",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "length_bucket"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "pct_viewed"
+      },
+      {
+        "field": "avg_views_if_viewed"
+      },
+      {
+        "field": "avg_length"
+      },
+      {
+        "field": "avg_revisions"
+      },
+      {
+        "field": "articles"
+      }
+    ]
+  },
+  "title": "q4_length_revisions"
+}

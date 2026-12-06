@@ -28,7 +28,7 @@ def main() -> None:
     sub.add_parser("download", help="fetch bronze files for the configured wiki/date range")
     sub.add_parser("build-silver", help="parse bronze into the silver tables")
     sub.add_parser("build-gold", help="run every question, write each as a Vega-Lite chart spec")
-    sub.add_parser("build-site", help="render every profile's gold/*.json as a static site/ (no Spark)")
+    sub.add_parser("build-site", help="render every profile's gold/*.json as a static results/site/ (no Spark)")
     run_q = sub.add_parser("run-question", help="run one question module against silver")
     run_q.add_argument("name", choices=sorted(QUESTIONS))
 

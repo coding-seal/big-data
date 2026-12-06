@@ -36,6 +36,9 @@ just/
 Dockerfile          -- distributable image: bakes in the pipeline, default CMD runs `just pipeline::all`
 Dockerfile.dev      -- dev environment: toolchain only, repo bind-mounted (`just docker::dev`)
 data/        -- bronze/ (shared raw downloads), silver/<wiki>/, gold/<wiki>/
+results/     -- committed publication artifacts, separate from the data lake
+  site/      -- static GitHub Pages bundle generated from gold JSON
+  enwiki-monthly-results-2026-12-02/ -- archived chart inputs used by the site
 docs/
   sources/   -- one file per Wikimedia dataset (location, format, size, description)
   arch/      -- system architecture, one file per concern (see docs/arch/README.md)
@@ -92,14 +95,15 @@ uv run python3 src/run.py --config config.enwiki.yaml download
 ## Site
 
 `just pipeline::site` (or `uv run python3 src/run.py build-site`) renders every
-profile's already-built `data/gold/<wiki>/*.json` into a static `site/` -- one
-page, one section per wiki, each chart captioned with its window/wiki/denominator.
-No Spark involved, so it's fast and doesn't need a container. Run `just
-pipeline::gold` first.
+profile's already-built `data/gold/<wiki>/*.json` into `results/site/`, with
+each chart captioned with its window/wiki/denominator. If `site_content.yaml`
+names a monthly result archive, it also creates one static page per archived
+month under `results/site/monthly/`. No Spark involved, so it's fast and doesn't need a
+container. Run `just pipeline::gold` first.
 
-`site/` is committed (unlike `data/`, which is gitignored and multi-GB) and
+`results/site/` is committed (unlike `data/`, which is gitignored and multi-GB) and
 published by `.github/workflows/pages.yml` on push to `master`. Regenerate and
-commit `site/` after any gold rebuild, then push, to update the published
+commit `results/site/` after any gold rebuild, then push, to update the published
 charts. One-time setup: repo Settings -> Pages -> "Build and deployment" ->
 Source: "GitHub Actions".
 

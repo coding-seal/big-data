@@ -1,0 +1,2200 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "category": "American_male_film_actors",
+        "hour": 20,
+        "views": 2131787,
+        "articles": 12137
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 21,
+        "views": 2116953,
+        "articles": 12115
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 19,
+        "views": 2060113,
+        "articles": 12047
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 20,
+        "views": 1976546,
+        "articles": 10340
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 22,
+        "views": 1965360,
+        "articles": 11996
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 21,
+        "views": 1956728,
+        "articles": 10352
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 18,
+        "views": 1951770,
+        "articles": 12079
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 19,
+        "views": 1909828,
+        "articles": 10330
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 17,
+        "views": 1883634,
+        "articles": 12030
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 16,
+        "views": 1871372,
+        "articles": 12022
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 2,
+        "views": 1848008,
+        "articles": 12043
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 3,
+        "views": 1830401,
+        "articles": 12040
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 20,
+        "views": 1829301,
+        "articles": 6919
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 22,
+        "views": 1825266,
+        "articles": 10297
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 23,
+        "views": 1816681,
+        "articles": 12070
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 21,
+        "views": 1814353,
+        "articles": 6915
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 18,
+        "views": 1810774,
+        "articles": 10293
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 15,
+        "views": 1802138,
+        "articles": 12009
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 1,
+        "views": 1802015,
+        "articles": 11955
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 0,
+        "views": 1773441,
+        "articles": 12001
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 19,
+        "views": 1771456,
+        "articles": 6899
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 17,
+        "views": 1747242,
+        "articles": 10301
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 16,
+        "views": 1732853,
+        "articles": 10312
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 2,
+        "views": 1725869,
+        "articles": 10282
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 21,
+        "views": 1715493,
+        "articles": 9205
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 3,
+        "views": 1708816,
+        "articles": 10325
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 20,
+        "views": 1701825,
+        "articles": 9185
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 23,
+        "views": 1687935,
+        "articles": 10315
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 20,
+        "views": 1683942,
+        "articles": 9875
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 22,
+        "views": 1682918,
+        "articles": 6893
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 1,
+        "views": 1681463,
+        "articles": 10319
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 18,
+        "views": 1676339,
+        "articles": 6880
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 15,
+        "views": 1667355,
+        "articles": 10293
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 21,
+        "views": 1667187,
+        "articles": 9838
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 19,
+        "views": 1660212,
+        "articles": 9193
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 14,
+        "views": 1655729,
+        "articles": 11923
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 0,
+        "views": 1652123,
+        "articles": 10304
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 20,
+        "views": 1651102,
+        "articles": 7959
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 21,
+        "views": 1650912,
+        "articles": 7969
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 4,
+        "views": 1643738,
+        "articles": 11964
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 21,
+        "views": 1622836,
+        "articles": 6751
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 19,
+        "views": 1622773,
+        "articles": 9744
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 17,
+        "views": 1615957,
+        "articles": 6897
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 20,
+        "views": 1615952,
+        "articles": 6742
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 19,
+        "views": 1608158,
+        "articles": 7969
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 16,
+        "views": 1606201,
+        "articles": 6885
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 22,
+        "views": 1588412,
+        "articles": 9183
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 21,
+        "views": 1583927,
+        "articles": 1248
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 19,
+        "views": 1574971,
+        "articles": 6751
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 18,
+        "views": 1566868,
+        "articles": 9229
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 2,
+        "views": 1563484,
+        "articles": 6878
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 22,
+        "views": 1554424,
+        "articles": 9700
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 3,
+        "views": 1550778,
+        "articles": 6889
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 15,
+        "views": 1545585,
+        "articles": 6882
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 23,
+        "views": 1544957,
+        "articles": 6891
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 22,
+        "views": 1540130,
+        "articles": 7965
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 20,
+        "views": 1532746,
+        "articles": 10303
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 4,
+        "views": 1532661,
+        "articles": 10269
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 14,
+        "views": 1532645,
+        "articles": 10230
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 18,
+        "views": 1530233,
+        "articles": 9839
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 1,
+        "views": 1523356,
+        "articles": 6889
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 18,
+        "views": 1519139,
+        "articles": 7976
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 17,
+        "views": 1510079,
+        "articles": 9172
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 21,
+        "views": 1508186,
+        "articles": 10308
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 16,
+        "views": 1507694,
+        "articles": 9166
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 0,
+        "views": 1506131,
+        "articles": 6893
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 19,
+        "views": 1503981,
+        "articles": 10314
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 22,
+        "views": 1501039,
+        "articles": 6748
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 18,
+        "views": 1488536,
+        "articles": 6743
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 2,
+        "views": 1477660,
+        "articles": 9159
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 2,
+        "views": 1473342,
+        "articles": 9788
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 17,
+        "views": 1470113,
+        "articles": 9756
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 22,
+        "views": 1468613,
+        "articles": 1248
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 17,
+        "views": 1463817,
+        "articles": 7953
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 16,
+        "views": 1460552,
+        "articles": 9732
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 16,
+        "views": 1458928,
+        "articles": 7940
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 15,
+        "views": 1458770,
+        "articles": 9135
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 23,
+        "views": 1456209,
+        "articles": 9185
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 3,
+        "views": 1455622,
+        "articles": 9187
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 3,
+        "views": 1452724,
+        "articles": 9763
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 2,
+        "views": 1441642,
+        "articles": 7943
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 23,
+        "views": 1439324,
+        "articles": 9795
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 1,
+        "views": 1437378,
+        "articles": 9084
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 16,
+        "views": 1437238,
+        "articles": 6739
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 1,
+        "views": 1436862,
+        "articles": 9639
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 17,
+        "views": 1436344,
+        "articles": 6743
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 18,
+        "views": 1434552,
+        "articles": 10308
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 5,
+        "views": 1431955,
+        "articles": 11862
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 14,
+        "views": 1423642,
+        "articles": 6843
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 3,
+        "views": 1419659,
+        "articles": 7957
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 0,
+        "views": 1419478,
+        "articles": 9151
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 21,
+        "views": 1418801,
+        "articles": 5078
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 23,
+        "views": 1414521,
+        "articles": 7950
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 15,
+        "views": 1412472,
+        "articles": 9703
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 0,
+        "views": 1411381,
+        "articles": 9739
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 13,
+        "views": 1410728,
+        "articles": 11788
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 15,
+        "views": 1410645,
+        "articles": 7932
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 22,
+        "views": 1408026,
+        "articles": 10252
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 4,
+        "views": 1405644,
+        "articles": 6874
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 1,
+        "views": 1400830,
+        "articles": 7943
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 15,
+        "views": 1388655,
+        "articles": 6721
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 2,
+        "views": 1387526,
+        "articles": 6717
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 0,
+        "views": 1381545,
+        "articles": 7960
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 23,
+        "views": 1375508,
+        "articles": 6739
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 17,
+        "views": 1375089,
+        "articles": 10249
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 20,
+        "views": 1370144,
+        "articles": 1248
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 3,
+        "views": 1366547,
+        "articles": 6737
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 16,
+        "views": 1362665,
+        "articles": 10233
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 14,
+        "views": 1349683,
+        "articles": 9064
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 1,
+        "views": 1345484,
+        "articles": 6722
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 0,
+        "views": 1335885,
+        "articles": 6742
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 5,
+        "views": 1332458,
+        "articles": 10249
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 15,
+        "views": 1312780,
+        "articles": 10187
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 4,
+        "views": 1310419,
+        "articles": 9116
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 14,
+        "views": 1305537,
+        "articles": 7921
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 13,
+        "views": 1304059,
+        "articles": 10172
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 23,
+        "views": 1303515,
+        "articles": 10253
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 22,
+        "views": 1301639,
+        "articles": 5033
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 4,
+        "views": 1297989,
+        "articles": 9666
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 14,
+        "views": 1297111,
+        "articles": 9636
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 14,
+        "views": 1286057,
+        "articles": 6692
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 21,
+        "views": 1282925,
+        "articles": 5477
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 4,
+        "views": 1276375,
+        "articles": 7940
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 2,
+        "views": 1272061,
+        "articles": 10201
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 0,
+        "views": 1263303,
+        "articles": 10293
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 1,
+        "views": 1253709,
+        "articles": 10249
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 3,
+        "views": 1245740,
+        "articles": 10261
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 23,
+        "views": 1245652,
+        "articles": 1248
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 4,
+        "views": 1237606,
+        "articles": 6706
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 5,
+        "views": 1231769,
+        "articles": 6859
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 6,
+        "views": 1222603,
+        "articles": 11805
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 20,
+        "views": 1215909,
+        "articles": 3569
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 13,
+        "views": 1212738,
+        "articles": 6826
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 14,
+        "views": 1207517,
+        "articles": 10135
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 20,
+        "views": 1204411,
+        "articles": 5068
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 21,
+        "views": 1203309,
+        "articles": 31684
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 21,
+        "views": 1199942,
+        "articles": 3558
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 22,
+        "views": 1186440,
+        "articles": 30688
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 12,
+        "views": 1184200,
+        "articles": 11742
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 19,
+        "views": 1176811,
+        "articles": 3566
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 13,
+        "views": 1170076,
+        "articles": 8962
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 20,
+        "views": 1166902,
+        "articles": 31800
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 22,
+        "views": 1161975,
+        "articles": 5396
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 20,
+        "views": 1156117,
+        "articles": 5448
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 15,
+        "views": 1154117,
+        "articles": 5110
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 21,
+        "views": 1148400,
+        "articles": 7600
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 5,
+        "views": 1145239,
+        "articles": 9090
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 14,
+        "views": 1142067,
+        "articles": 5111
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 6,
+        "views": 1134080,
+        "articles": 10211
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 20,
+        "views": 1129939,
+        "articles": 7585
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 13,
+        "views": 1129597,
+        "articles": 7869
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 16,
+        "views": 1126151,
+        "articles": 5114
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 4,
+        "views": 1125793,
+        "articles": 10158
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 5,
+        "views": 1123709,
+        "articles": 9572
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 22,
+        "views": 1115254,
+        "articles": 3572
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 13,
+        "views": 1114637,
+        "articles": 6663
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 5,
+        "views": 1113015,
+        "articles": 7908
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 18,
+        "views": 1112729,
+        "articles": 3568
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 13,
+        "views": 1105644,
+        "articles": 9512
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 19,
+        "views": 1100140,
+        "articles": 1248
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 23,
+        "views": 1096898,
+        "articles": 5038
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 19,
+        "views": 1094435,
+        "articles": 7546
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 12,
+        "views": 1091539,
+        "articles": 10154
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 15,
+        "views": 1090121,
+        "articles": 32396
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 5,
+        "views": 1088213,
+        "articles": 6692
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 17,
+        "views": 1077666,
+        "articles": 3556
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 7,
+        "views": 1076947,
+        "articles": 11715
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 21,
+        "views": 1072376,
+        "articles": 41095
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 16,
+        "views": 1071471,
+        "articles": 3565
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 19,
+        "views": 1067559,
+        "articles": 5074
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 19,
+        "views": 1064555,
+        "articles": 31778
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 22,
+        "views": 1063312,
+        "articles": 7571
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 16,
+        "views": 1060931,
+        "articles": 32198
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 6,
+        "views": 1059345,
+        "articles": 6862
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 18,
+        "views": 1055164,
+        "articles": 1248
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 13,
+        "views": 1052999,
+        "articles": 10043
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 17,
+        "views": 1051194,
+        "articles": 5081
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 18,
+        "views": 1048199,
+        "articles": 5073
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 2,
+        "views": 1045339,
+        "articles": 3548
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 14,
+        "views": 1039917,
+        "articles": 32381
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 18,
+        "views": 1036508,
+        "articles": 7627
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 13,
+        "views": 1035113,
+        "articles": 5111
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 11,
+        "views": 1032183,
+        "articles": 11692
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 3,
+        "views": 1030826,
+        "articles": 3577
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 23,
+        "views": 1029977,
+        "articles": 3570
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 15,
+        "views": 1028159,
+        "articles": 3553
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 15,
+        "views": 1025944,
+        "articles": 1248
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 17,
+        "views": 1022243,
+        "articles": 1248
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 23,
+        "views": 1022180,
+        "articles": 30843
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 1,
+        "views": 1021495,
+        "articles": 3562
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 12,
+        "views": 1021134,
+        "articles": 6817
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 20,
+        "views": 1020937,
+        "articles": 41318
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 22,
+        "views": 1017000,
+        "articles": 40214
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 2,
+        "views": 1012481,
+        "articles": 7548
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 0,
+        "views": 1009848,
+        "articles": 3565
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 14,
+        "views": 1009366,
+        "articles": 1248
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 18,
+        "views": 1008969,
+        "articles": 31886
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 16,
+        "views": 1008270,
+        "articles": 1248
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 7,
+        "views": 996383,
+        "articles": 10157
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 0,
+        "views": 996257,
+        "articles": 1248
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 17,
+        "views": 995452,
+        "articles": 7583
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 5,
+        "views": 994957,
+        "articles": 10123
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 16,
+        "views": 992123,
+        "articles": 7545
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 3,
+        "views": 989220,
+        "articles": 7578
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 12,
+        "views": 986975,
+        "articles": 8937
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 6,
+        "views": 986447,
+        "articles": 8945
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 8,
+        "views": 986190,
+        "articles": 11568
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 17,
+        "views": 984897,
+        "articles": 31525
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 23,
+        "views": 981314,
+        "articles": 7591
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 1,
+        "views": 981309,
+        "articles": 7426
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 23,
+        "views": 979885,
+        "articles": 5358
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 12,
+        "views": 972820,
+        "articles": 5101
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 10,
+        "views": 969453,
+        "articles": 11614
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 11,
+        "views": 963549,
+        "articles": 5112
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 0,
+        "views": 963368,
+        "articles": 7523
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 15,
+        "views": 962965,
+        "articles": 42044
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 2,
+        "views": 961710,
+        "articles": 1248
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 9,
+        "views": 960446,
+        "articles": 11585
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 15,
+        "views": 956539,
+        "articles": 7480
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 6,
+        "views": 955647,
+        "articles": 7863
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 14,
+        "views": 953089,
+        "articles": 42256
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 12,
+        "views": 950910,
+        "articles": 7855
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 6,
+        "views": 950355,
+        "articles": 9508
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 11,
+        "views": 949193,
+        "articles": 10080
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 14,
+        "views": 946990,
+        "articles": 3545
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 6,
+        "views": 946906,
+        "articles": 6685
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 13,
+        "views": 944473,
+        "articles": 31915
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 12,
+        "views": 943803,
+        "articles": 6661
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 7,
+        "views": 940527,
+        "articles": 6812
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 10,
+        "views": 939728,
+        "articles": 5102
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 4,
+        "views": 938794,
+        "articles": 3548
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 16,
+        "views": 930067,
+        "articles": 41576
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 12,
+        "views": 926318,
+        "articles": 9432
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 1,
+        "views": 924823,
+        "articles": 1248
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 12,
+        "views": 910877,
+        "articles": 9983
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 13,
+        "views": 909147,
+        "articles": 1248
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 8,
+        "views": 909084,
+        "articles": 10032
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 19,
+        "views": 908419,
+        "articles": 5459
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 9,
+        "views": 903921,
+        "articles": 5086
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 19,
+        "views": 901818,
+        "articles": 41457
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 11,
+        "views": 896632,
+        "articles": 6792
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 3,
+        "views": 891315,
+        "articles": 1248
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 10,
+        "views": 889508,
+        "articles": 10036
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 12,
+        "views": 884348,
+        "articles": 31753
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 9,
+        "views": 882989,
+        "articles": 10033
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 6,
+        "views": 882409,
+        "articles": 10029
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 14,
+        "views": 882386,
+        "articles": 7428
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 0,
+        "views": 882160,
+        "articles": 4981
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 15,
+        "views": 881027,
+        "articles": 5548
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 4,
+        "views": 879897,
+        "articles": 7489
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 7,
+        "views": 879642,
+        "articles": 8897
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 18,
+        "views": 878063,
+        "articles": 41467
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 14,
+        "views": 873542,
+        "articles": 5526
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 17,
+        "views": 873069,
+        "articles": 40734
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 13,
+        "views": 866779,
+        "articles": 41448
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 8,
+        "views": 864103,
+        "articles": 6785
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 11,
+        "views": 863506,
+        "articles": 8856
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 16,
+        "views": 860126,
+        "articles": 5505
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 23,
+        "views": 855731,
+        "articles": 39738
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 11,
+        "views": 853146,
+        "articles": 31282
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 7,
+        "views": 851077,
+        "articles": 6660
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 7,
+        "views": 849364,
+        "articles": 7823
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 0,
+        "views": 846440,
+        "articles": 30345
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 10,
+        "views": 846054,
+        "articles": 6777
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 10,
+        "views": 845426,
+        "articles": 30910
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 9,
+        "views": 841963,
+        "articles": 6785
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 12,
+        "views": 838956,
+        "articles": 1248
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 12,
+        "views": 838924,
+        "articles": 41491
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 9,
+        "views": 833698,
+        "articles": 1248
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 7,
+        "views": 832213,
+        "articles": 9429
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 11,
+        "views": 830342,
+        "articles": 1248
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 11,
+        "views": 830058,
+        "articles": 6612
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 11,
+        "views": 830008,
+        "articles": 7763
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 10,
+        "views": 829328,
+        "articles": 1248
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 18,
+        "views": 828288,
+        "articles": 5484
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 11,
+        "views": 825020,
+        "articles": 40762
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 9,
+        "views": 824699,
+        "articles": 29571
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 2,
+        "views": 824592,
+        "articles": 4831
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 5,
+        "views": 822586,
+        "articles": 3551
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 11,
+        "views": 821579,
+        "articles": 9785
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 17,
+        "views": 816162,
+        "articles": 5465
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 7,
+        "views": 815024,
+        "articles": 9851
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 4,
+        "views": 811440,
+        "articles": 1248
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 8,
+        "views": 810070,
+        "articles": 8835
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 10,
+        "views": 808295,
+        "articles": 40320
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 10,
+        "views": 806628,
+        "articles": 8829
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 13,
+        "views": 806437,
+        "articles": 3534
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 1,
+        "views": 802649,
+        "articles": 4885
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 11,
+        "views": 801405,
+        "articles": 9401
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 0,
+        "views": 794313,
+        "articles": 5251
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 13,
+        "views": 792305,
+        "articles": 5428
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 9,
+        "views": 790540,
+        "articles": 8815
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 8,
+        "views": 787238,
+        "articles": 5036
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 8,
+        "views": 785419,
+        "articles": 6635
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 10,
+        "views": 780714,
+        "articles": 9745
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 10,
+        "views": 779700,
+        "articles": 6620
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 8,
+        "views": 779392,
+        "articles": 7800
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 8,
+        "views": 777028,
+        "articles": 9867
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 3,
+        "views": 776872,
+        "articles": 4820
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 10,
+        "views": 773763,
+        "articles": 7761
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 2,
+        "views": 772364,
+        "articles": 26520
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 9,
+        "views": 769788,
+        "articles": 38649
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 8,
+        "views": 769281,
+        "articles": 1248
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 9,
+        "views": 767733,
+        "articles": 9745
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 9,
+        "views": 766698,
+        "articles": 6599
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 13,
+        "views": 764793,
+        "articles": 7310
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 8,
+        "views": 762005,
+        "articles": 9264
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 9,
+        "views": 758602,
+        "articles": 7764
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 1,
+        "views": 758382,
+        "articles": 27140
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 5,
+        "views": 756747,
+        "articles": 7441
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 3,
+        "views": 753975,
+        "articles": 27290
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 10,
+        "views": 748135,
+        "articles": 9348
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 8,
+        "views": 747188,
+        "articles": 29272
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 0,
+        "views": 746187,
+        "articles": 39293
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 9,
+        "views": 739051,
+        "articles": 9301
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 12,
+        "views": 737017,
+        "articles": 5372
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 10,
+        "views": 727952,
+        "articles": 5365
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 11,
+        "views": 720989,
+        "articles": 5360
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 9,
+        "views": 720304,
+        "articles": 5218
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 4,
+        "views": 717210,
+        "articles": 4770
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 4,
+        "views": 715345,
+        "articles": 26760
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 7,
+        "views": 714215,
+        "articles": 1248
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 6,
+        "views": 704170,
+        "articles": 3540
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 5,
+        "views": 702859,
+        "articles": 1248
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 2,
+        "views": 698802,
+        "articles": 4985
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 2,
+        "views": 694262,
+        "articles": 34457
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 7,
+        "views": 692804,
+        "articles": 4933
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 7,
+        "views": 689655,
+        "articles": 28374
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 8,
+        "views": 684466,
+        "articles": 38029
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 1,
+        "views": 680843,
+        "articles": 5026
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 12,
+        "views": 678453,
+        "articles": 3524
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 3,
+        "views": 673427,
+        "articles": 4988
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 8,
+        "views": 665864,
+        "articles": 5228
+      },
+      {
+        "category": "2026_FIFA_World_Cup_players",
+        "hour": 6,
+        "views": 664896,
+        "articles": 1248
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 5,
+        "views": 654063,
+        "articles": 26517
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 1,
+        "views": 652846,
+        "articles": 35279
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 4,
+        "views": 648257,
+        "articles": 4948
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 3,
+        "views": 647464,
+        "articles": 35778
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 5,
+        "views": 643640,
+        "articles": 4805
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 6,
+        "views": 641136,
+        "articles": 7248
+      },
+      {
+        "category": "Men's_association_football_forwards",
+        "hour": 6,
+        "views": 640292,
+        "articles": 27167
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 12,
+        "views": 639768,
+        "articles": 7244
+      },
+      {
+        "category": "Premier_League_players",
+        "hour": 6,
+        "views": 625990,
+        "articles": 4827
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 7,
+        "views": 624316,
+        "articles": 3520
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 7,
+        "views": 623489,
+        "articles": 5060
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 4,
+        "views": 620478,
+        "articles": 35024
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 7,
+        "views": 610291,
+        "articles": 36877
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 5,
+        "views": 597535,
+        "articles": 4925
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 11,
+        "views": 594880,
+        "articles": 3498
+      },
+      {
+        "category": "La_Liga_players",
+        "hour": 6,
+        "views": 580807,
+        "articles": 4929
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 8,
+        "views": 576152,
+        "articles": 3513
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 5,
+        "views": 565054,
+        "articles": 34742
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 10,
+        "views": 564403,
+        "articles": 3487
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 7,
+        "views": 561370,
+        "articles": 7229
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 9,
+        "views": 559580,
+        "articles": 3493
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 11,
+        "views": 551604,
+        "articles": 7137
+      },
+      {
+        "category": "Men's_association_football_midfielders",
+        "hour": 6,
+        "views": 550245,
+        "articles": 35605
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 8,
+        "views": 512003,
+        "articles": 7148
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 10,
+        "views": 508924,
+        "articles": 7136
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 9,
+        "views": 495079,
+        "articles": 7107
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "ordinal",
+      "title": "Hour (UTC)"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative",
+      "stack": null
+    },
+    "color": {
+      "field": "category",
+      "type": "nominal",
+      "title": "Category (non-maintenance)"
+    },
+    "tooltip": [
+      {
+        "field": "category"
+      },
+      {
+        "field": "hour"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "articles"
+      }
+    ]
+  },
+  "title": "q1b_topic_time_filtered"
+}

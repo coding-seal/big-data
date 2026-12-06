@@ -51,7 +51,7 @@ question name: _require-container
 gold: _require-container
     {{run}} build-gold
 
-# Render every profile's already-built gold/*.json as a static site/
+# Render every profile's already-built gold/*.json as a static results/site/
 # (index.html + copied chart specs) for GitHub Pages. Spans every
 # config*.yaml, not just {{config}}, so no --config here -- see
 # pipeline/site.py.

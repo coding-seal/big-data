@@ -23,31 +23,42 @@
 body {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   background: var(--page); color: var(--ink);
-  max-width: 920px; margin: 0 auto; padding: 2.5rem 1.25rem 1rem;
+  margin: 0; padding: 0;
   line-height: 1.5;
 }
+.layout { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 1rem; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 3rem; }
+.sidebar { position: sticky; top: 1.25rem; align-self: start; }
+.site-name { display: block; color: var(--ink); font-size: 0.95rem; font-weight: 700; line-height: 1.2; text-decoration: none; margin-bottom: 1.25rem; }
+.site-nav h2 { color: var(--muted); font-size: 0.7rem; letter-spacing: 0.08em; margin: 1.1rem 0 0.35rem; text-transform: uppercase; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; }
+.site-nav a { color: var(--ink-2); display: block; font-size: 0.88rem; padding: 0.25rem 0; text-decoration: none; }
+.site-nav a:hover { color: var(--ink); text-decoration: underline; }
+.content { min-width: 0; }
+.page-header { border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; padding-bottom: 1.25rem; }
 h1 { margin: 0 0 0.3rem; font-size: 1.8rem; letter-spacing: -0.01em; }
 .subtitle { color: var(--ink-2); margin: 0 0 1rem; }
 .subtitle a { color: inherit; text-decoration: underline; }
 .intro { color: var(--ink-2); margin: 0 0 1.25rem; }
-.toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.5rem; padding: 0; list-style: none; }
-.toc a {
-  color: var(--ink-2); text-decoration: none; font-size: 0.85rem;
-  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 999px;
-}
-.toc a:hover { color: var(--ink); border-color: var(--ink-2); }
 .wiki-section {
   margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1.5rem;
   scroll-margin-top: 1rem;
 }
+.page-header + .wiki-section { border-top: 0; margin-top: 0; padding-top: 0; }
+.project-overview { display: grid; gap: 1rem; }
+.project-overview section { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem 1.25rem; }
+.project-overview h2 { font-size: 1.05rem; margin: 0 0 0.45rem; }
+.project-overview p { color: var(--ink-2); margin: 0; }
+.project-overview ul { color: var(--ink-2); margin: 0; padding-left: 1.2rem; }
 .wiki-section h2 { margin: 0 0 0.2rem; font-size: 1.3rem; }
 .window { color: var(--muted); font-size: 0.85rem; margin: 0 0 1rem; }
-.quicknav { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.5rem; padding: 0; list-style: none; }
+.quicknav { display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 0 0 0.75rem; padding: 0; list-style: none; }
 .quicknav a {
-  color: var(--ink-2); text-decoration: none; font-size: 0.8rem;
-  padding: 0.2rem 0.6rem; border: 1px solid var(--border); border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--ink-2); border-radius: 7px;
+  color: var(--ink); display: block; font-size: 0.85rem; font-weight: 650;
+  min-width: 2.8rem; padding: 0.4rem 0.7rem; text-align: center; text-decoration: none;
 }
-.quicknav a:hover { color: var(--ink); border-color: var(--ink-2); }
+.quicknav a:hover { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.quicknav a:focus-visible { outline: 3px solid var(--caveat-border); outline-offset: 2px; }
 .chart-card {
   margin: 1.5rem 0; padding: 1.25rem 1.5rem; background: var(--surface);
   border: 1px solid var(--border); border-radius: 12px;
@@ -55,49 +66,111 @@ h1 { margin: 0 0 0.3rem; font-size: 1.8rem; letter-spacing: -0.01em; }
 }
 .chart-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
 .summary { color: var(--ink-2); margin: 0 0 1rem; }
+.caption { color: var(--ink-2); font-size: 0.9rem; margin: 1rem 0 0; }
 .caveat {
   color: var(--caveat-ink); font-size: 0.85rem; margin: 1rem 0 0;
   border-left: 3px solid var(--caveat-border); padding-left: 0.75rem;
 }
 .chart { width: 100%; overflow-x: auto; scroll-margin-top: 1rem; }
-footer { margin: 3rem 0 1.5rem; color: var(--muted); font-size: 0.8rem; }
+.chart .vega-embed { display: table; margin-inline: auto; }
+.chart > canvas, .chart > svg { display: block; margin-inline: auto; }
+.archive { margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1.5rem; }
+.archive h2 { margin: 0 0 0.2rem; font-size: 1.3rem; }
+.archive-intro { color: var(--ink-2); margin: 0 0 1rem; }
+.month-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 0.65rem; padding: 0; list-style: none; }
+.month-list a { display: block; color: var(--ink); text-decoration: none; padding: 0.9rem 1rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.month-list a:hover { border-color: var(--ink-2); }
+.month-status { display: block; color: var(--muted); font-size: 0.85rem; font-weight: 400; margin-top: 0.2rem; }
+.back { margin: 0 0 1.25rem; }
+.back a { color: var(--ink-2); }
+footer { border-top: 1px solid var(--border); margin: 3rem 0 1.5rem; padding-top: 1rem; color: var(--muted); font-size: 0.8rem; }
+footer a { color: inherit; }
+@media (max-width: 720px) {
+  .layout { display: block; padding-top: 1.25rem; }
+  .sidebar { position: static; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; padding-bottom: 1rem; }
+  .site-name { margin-bottom: 0.75rem; }
+  .site-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+  .site-nav h2 { margin: 0; width: 100%; }
+  .site-nav ul { display: flex; flex-wrap: wrap; gap: 0.2rem 0.75rem; }
+}
 </style>
 </head>
 <body>
+<div class="layout">
+<aside class="sidebar">
+  <a class="site-name" href="{{ page.root_prefix or './' }}">Трафик просмотров Википедии</a>
+  <nav class="site-nav" aria-label="Разделы сайта">
+    <h2>Английская Википедия</h2>
+    <ul>
+      <li><a href="{{ page.enwiki_href }}">Последняя неделя</a></li>
+      {% for month in navigation_months %}<li><a href="{{ page.root_prefix }}monthly/{{ month.id }}/">{{ month.label }}</a></li>{% endfor %}
+    </ul>
+    <h2>Simple English Wikipedia</h2>
+    <ul><li><a href="{{ page.simplewiki_href }}">Последняя неделя</a></li></ul>
+  </nav>
+</aside>
+<main class="content">
+<header class="page-header">
 <h1>{{ page.heading }}</h1>
-<p class="subtitle">{{ page.subtitle_html | safe }}</p>
+{% if page.subtitle_html %}<p class="subtitle">{{ page.subtitle_html | safe }}</p>{% endif %}
 {% if page.intro_html %}<p class="intro">{{ page.intro_html | safe }}</p>{% endif %}
+{% if page.back_href %}<p class="back"><a href="{{ page.back_href }}">&larr; {{ page.back_label }}</a></p>{% endif %}
+{% if page.period %}<p class="window">Период: {{ page.period }}</p>{% endif %}
+{% if page.questions %}<ul class="quicknav">{% for chart in page.questions %}<li><a href="#{{ chart.id }}">{{ chart.short or chart.title }}</a></li>{% endfor %}</ul>{% endif %}
+</header>
 
-<ul class="toc">
-  {% for section in sections %}<li><a href="#wiki-{{ section.id }}">{{ section.label }}</a></li>{% endfor %}
-</ul>
+{% if page.project %}
+<div class="project-overview">
+  <section><h2>{{ page.project.about_title }}</h2><p>{{ page.project.about }}</p></section>
+  <section><h2>{{ page.project.questions_title }}</h2><ul>{% for item in page.project.questions %}<li>{{ item }}</li>{% endfor %}</ul></section>
+  <section><h2>{{ page.project.data_title }}</h2><p>{{ page.project.data_html | safe }}</p></section>
+  <section><h2>{{ page.project.results_title }}</h2><p>{{ page.project.results_html | safe }}</p></section>
+</div>
+{% endif %}
 
 {% for section in sections %}
 <section class="wiki-section" id="wiki-{{ section.id }}">
+{% if not page.questions %}
   <h2>{{ section.label }}</h2>
   <p class="window">Период: {{ section.window }}</p>
   <ul class="quicknav">
     {% for chart in section.charts %}<li><a href="#{{ chart.id }}">{{ chart.short or chart.title }}</a></li>{% endfor %}
   </ul>
+{% endif %}
   {% for chart in section.charts %}
   <article class="chart-card">
     <h3>{{ chart.title }}</h3>
     {% if chart.summary %}<p class="summary">{{ chart.summary }}</p>{% endif %}
     <div class="chart" id="{{ chart.id }}"></div>
+{% if chart.caption %}    <p class="caption">{{ chart.caption }}</p>{% endif %}
     {% if chart.caveat %}<p class="caveat">{{ chart.caveat }}</p>{% endif %}
   </article>
   {% endfor %}
 </section>
 {% endfor %}
 
-<footer>{{ page.footer }}</footer>
+{% if monthly_archive %}
+<section class="archive" id="monthly-results">
+  <h2>{{ monthly_archive.heading }}</h2>
+  <p class="archive-intro">{{ monthly_archive.intro }}</p>
+  <p class="caveat">{{ monthly_archive.caveat }}</p>
+  <ul class="month-list">
+    {% for month in monthly_archive.months %}<li><a href="monthly/{{ month.id }}/">{{ month.label }} <span class="month-status">{{ month.chart_count }} / {{ month.expected_charts }} графиков</span></a></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<footer>{{ page.footer_html | safe }}</footer>
 <script>
 const specs = {{ specs_json | safe }};
 const lightConfig = {{ light_config_json | safe }};
 const darkConfig = {{ dark_config_json | safe }};
 const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
 const config = isDark ? darkConfig : lightConfig;
-specs.forEach(({ id, url }) => vegaEmbed('#' + id, url, { actions: false, config }));
+const render = ({ id, url }) => vegaEmbed('#' + id, url, { actions: false, config });
+specs.forEach(render);
 </script>
+</main>
+</div>
 </body>
 </html>

@@ -1,0 +1,1227 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 0,
+        "views": 9279047,
+        "articles": 1870569
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 1,
+        "views": 9146997,
+        "articles": 1864179
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 2,
+        "views": 9262189,
+        "articles": 1852471
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 3,
+        "views": 9197590,
+        "articles": 1845470
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 4,
+        "views": 8579209,
+        "articles": 1800588
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 5,
+        "views": 7900912,
+        "articles": 1781427
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 6,
+        "views": 7359524,
+        "articles": 1712740
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 7,
+        "views": 7584263,
+        "articles": 1732991
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 8,
+        "views": 7915449,
+        "articles": 1773544
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 9,
+        "views": 8342427,
+        "articles": 1829683
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 10,
+        "views": 8596776,
+        "articles": 1860632
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 11,
+        "views": 8686638,
+        "articles": 1862200
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 12,
+        "views": 9382727,
+        "articles": 1934032
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 13,
+        "views": 10889981,
+        "articles": 2052851
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 14,
+        "views": 12538668,
+        "articles": 2167279
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 15,
+        "views": 13282413,
+        "articles": 2212399
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 16,
+        "views": 13467240,
+        "articles": 2226875
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 17,
+        "views": 12907624,
+        "articles": 2179640
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 18,
+        "views": 12904047,
+        "articles": 2165933
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 19,
+        "views": 12981118,
+        "articles": 2163868
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 20,
+        "views": 12774892,
+        "articles": 2162299
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 21,
+        "views": 12049941,
+        "articles": 2136412
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 22,
+        "views": 10852904,
+        "articles": 2042235
+      },
+      {
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "hour": 23,
+        "views": 9419007,
+        "articles": 1891642
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 0,
+        "views": 9301940,
+        "articles": 1858977
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 1,
+        "views": 9497170,
+        "articles": 1875355
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 2,
+        "views": 9694590,
+        "articles": 1875504
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 3,
+        "views": 9640291,
+        "articles": 1872031
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 4,
+        "views": 8975274,
+        "articles": 1815710
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 5,
+        "views": 8447386,
+        "articles": 1838312
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 6,
+        "views": 8021763,
+        "articles": 1830363
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 7,
+        "views": 8228877,
+        "articles": 1827140
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 8,
+        "views": 8613579,
+        "articles": 1857723
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 9,
+        "views": 8995200,
+        "articles": 1874657
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 10,
+        "views": 9221808,
+        "articles": 1895529
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 11,
+        "views": 9437681,
+        "articles": 1932613
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 12,
+        "views": 9994695,
+        "articles": 1952328
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 13,
+        "views": 11396306,
+        "articles": 2069414
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 14,
+        "views": 12968197,
+        "articles": 2182769
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 15,
+        "views": 13685786,
+        "articles": 2242143
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 16,
+        "views": 13801415,
+        "articles": 2238253
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 17,
+        "views": 13383157,
+        "articles": 2221405
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 18,
+        "views": 13447557,
+        "articles": 2196649
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 19,
+        "views": 13728053,
+        "articles": 2246122
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 20,
+        "views": 13597890,
+        "articles": 2211280
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 21,
+        "views": 13033808,
+        "articles": 2173024
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 22,
+        "views": 11694365,
+        "articles": 2078112
+      },
+      {
+        "day_of_week": "Monday",
+        "is_weekend": false,
+        "hour": 23,
+        "views": 10207950,
+        "articles": 1959352
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 0,
+        "views": 9661462,
+        "articles": 1973821
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 1,
+        "views": 9564194,
+        "articles": 1971403
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 2,
+        "views": 9647748,
+        "articles": 1970338
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 3,
+        "views": 9524150,
+        "articles": 1978561
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 4,
+        "views": 9037506,
+        "articles": 1992083
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 5,
+        "views": 8355976,
+        "articles": 1951425
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 6,
+        "views": 7772009,
+        "articles": 1861012
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 7,
+        "views": 8019997,
+        "articles": 1873505
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 8,
+        "views": 8385063,
+        "articles": 1907276
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 9,
+        "views": 8764586,
+        "articles": 1940124
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 10,
+        "views": 9038261,
+        "articles": 1976746
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 11,
+        "views": 9115525,
+        "articles": 1972281
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 12,
+        "views": 9952843,
+        "articles": 2042279
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 13,
+        "views": 11583088,
+        "articles": 2166934
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 14,
+        "views": 13319348,
+        "articles": 2264233
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 15,
+        "views": 14090814,
+        "articles": 2281890
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 16,
+        "views": 14250142,
+        "articles": 2298480
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 17,
+        "views": 13728350,
+        "articles": 2265949
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 18,
+        "views": 13773746,
+        "articles": 2242254
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 19,
+        "views": 14039021,
+        "articles": 2264076
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 20,
+        "views": 13790604,
+        "articles": 2241433
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 21,
+        "views": 13164282,
+        "articles": 2229383
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 22,
+        "views": 11429261,
+        "articles": 2069570
+      },
+      {
+        "day_of_week": "Thursday",
+        "is_weekend": false,
+        "hour": 23,
+        "views": 9920684,
+        "articles": 1945134
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 0,
+        "views": 12172177,
+        "articles": 2177412
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 1,
+        "views": 12076328,
+        "articles": 2152576
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 2,
+        "views": 12339675,
+        "articles": 2208519
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 3,
+        "views": 12114055,
+        "articles": 2193687
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 4,
+        "views": 11219026,
+        "articles": 2114592
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 5,
+        "views": 10262690,
+        "articles": 2079960
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 6,
+        "views": 9623944,
+        "articles": 2023526
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 7,
+        "views": 9927288,
+        "articles": 2042949
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 8,
+        "views": 10492201,
+        "articles": 2098919
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 9,
+        "views": 10979787,
+        "articles": 2148448
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 10,
+        "views": 11480302,
+        "articles": 2268665
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 11,
+        "views": 11548467,
+        "articles": 2229342
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 12,
+        "views": 12529188,
+        "articles": 2279202
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 13,
+        "views": 14402884,
+        "articles": 2359540
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 14,
+        "views": 16642179,
+        "articles": 2524481
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 15,
+        "views": 17718949,
+        "articles": 2612469
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 16,
+        "views": 17967156,
+        "articles": 2632000
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 17,
+        "views": 17127360,
+        "articles": 2540030
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 18,
+        "views": 17330389,
+        "articles": 2527659
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 19,
+        "views": 18269455,
+        "articles": 2675478
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 20,
+        "views": 17571955,
+        "articles": 2566375
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 21,
+        "views": 16797797,
+        "articles": 2555735
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 22,
+        "views": 14763715,
+        "articles": 2411063
+      },
+      {
+        "day_of_week": "Tuesday",
+        "is_weekend": false,
+        "hour": 23,
+        "views": 12779088,
+        "articles": 2275829
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 0,
+        "views": 12009782,
+        "articles": 2232429
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 1,
+        "views": 12125787,
+        "articles": 2270718
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 2,
+        "views": 12210599,
+        "articles": 2237418
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 3,
+        "views": 11944915,
+        "articles": 2233455
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 4,
+        "views": 11015315,
+        "articles": 2132981
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 5,
+        "views": 10084156,
+        "articles": 2051824
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 6,
+        "views": 9534843,
+        "articles": 2032274
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 7,
+        "views": 9928606,
+        "articles": 2097513
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 8,
+        "views": 10361817,
+        "articles": 2094115
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 9,
+        "views": 10867578,
+        "articles": 2121814
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 10,
+        "views": 11210711,
+        "articles": 2169468
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 11,
+        "views": 11370226,
+        "articles": 2186790
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 12,
+        "views": 12332694,
+        "articles": 2241359
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 13,
+        "views": 14368592,
+        "articles": 2377639
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 14,
+        "views": 16620350,
+        "articles": 2508728
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 15,
+        "views": 17645108,
+        "articles": 2551350
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 16,
+        "views": 17829055,
+        "articles": 2574498
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 17,
+        "views": 17145580,
+        "articles": 2507780
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 18,
+        "views": 17019469,
+        "articles": 2465932
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 19,
+        "views": 17602951,
+        "articles": 2547210
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 20,
+        "views": 17393018,
+        "articles": 2544297
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 21,
+        "views": 16357892,
+        "articles": 2458655
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 22,
+        "views": 14469520,
+        "articles": 2365904
+      },
+      {
+        "day_of_week": "Wednesday",
+        "is_weekend": false,
+        "hour": 23,
+        "views": 12492422,
+        "articles": 2201679
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 0,
+        "views": 8575006,
+        "articles": 1811403
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 1,
+        "views": 8262005,
+        "articles": 1788667
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 2,
+        "views": 8182336,
+        "articles": 1774823
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 3,
+        "views": 8067551,
+        "articles": 1756168
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 4,
+        "views": 7816040,
+        "articles": 1726797
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 5,
+        "views": 7213575,
+        "articles": 1670898
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 6,
+        "views": 6677981,
+        "articles": 1626689
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 7,
+        "views": 6472179,
+        "articles": 1610669
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 8,
+        "views": 6452817,
+        "articles": 1614441
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 9,
+        "views": 6420505,
+        "articles": 1632006
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 10,
+        "views": 6635721,
+        "articles": 1659721
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 11,
+        "views": 6866567,
+        "articles": 1682588
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 12,
+        "views": 7281782,
+        "articles": 1730078
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 13,
+        "views": 7870280,
+        "articles": 1789865
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 14,
+        "views": 8584827,
+        "articles": 1859643
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 15,
+        "views": 9219570,
+        "articles": 1919660
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 16,
+        "views": 9776454,
+        "articles": 1960398
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 17,
+        "views": 9810511,
+        "articles": 1975304
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 18,
+        "views": 10305322,
+        "articles": 2066378
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 19,
+        "views": 12140095,
+        "articles": 2495395
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 20,
+        "views": 11404879,
+        "articles": 2309843
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 21,
+        "views": 11168960,
+        "articles": 2240584
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 22,
+        "views": 10775301,
+        "articles": 2200957
+      },
+      {
+        "day_of_week": "Saturday",
+        "is_weekend": true,
+        "hour": 23,
+        "views": 9435335,
+        "articles": 1908076
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 0,
+        "views": 8871276,
+        "articles": 1842712
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 1,
+        "views": 8523664,
+        "articles": 1821675
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 2,
+        "views": 8459411,
+        "articles": 1808293
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 3,
+        "views": 8515316,
+        "articles": 1806506
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 4,
+        "views": 8225720,
+        "articles": 1784893
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 5,
+        "views": 7562712,
+        "articles": 1732313
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 6,
+        "views": 6902692,
+        "articles": 1667770
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 7,
+        "views": 6657260,
+        "articles": 1645437
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 8,
+        "views": 6645902,
+        "articles": 1654277
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 9,
+        "views": 6690699,
+        "articles": 1667542
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 10,
+        "views": 6900102,
+        "articles": 1688600
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 11,
+        "views": 7142202,
+        "articles": 1712009
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 12,
+        "views": 7628606,
+        "articles": 1749770
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 13,
+        "views": 8328139,
+        "articles": 1810397
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 14,
+        "views": 9004032,
+        "articles": 1879959
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 15,
+        "views": 9701093,
+        "articles": 1940298
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 16,
+        "views": 10293618,
+        "articles": 1984631
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 17,
+        "views": 10459281,
+        "articles": 2019135
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 18,
+        "views": 10589618,
+        "articles": 2017743
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 19,
+        "views": 10945145,
+        "articles": 2032263
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 20,
+        "views": 11338910,
+        "articles": 2076704
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 21,
+        "views": 11137097,
+        "articles": 2033097
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 22,
+        "views": 10570962,
+        "articles": 1977802
+      },
+      {
+        "day_of_week": "Sunday",
+        "is_weekend": true,
+        "hour": 23,
+        "views": 9722801,
+        "articles": 1901536
+      }
+    ]
+  },
+  "mark": "line",
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "ordinal",
+      "title": "Hour (UTC)"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative",
+      "title": "Views (excl. Main_Page)"
+    },
+    "color": {
+      "field": "day_of_week",
+      "type": "nominal",
+      "sort": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "day_of_week"
+      },
+      {
+        "field": "hour"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "articles"
+      },
+      {
+        "field": "is_weekend"
+      }
+    ]
+  },
+  "title": "q5b_weekday_no_mainpage"
+}

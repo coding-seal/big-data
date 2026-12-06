@@ -1,0 +1,2200 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "category": "American_male_film_actors",
+        "hour": 21,
+        "views": 2220677,
+        "articles": 12145
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 20,
+        "views": 2217835,
+        "articles": 12186
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 19,
+        "views": 2156864,
+        "articles": 12154
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 22,
+        "views": 2068859,
+        "articles": 12173
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 21,
+        "views": 2053318,
+        "articles": 10338
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 20,
+        "views": 2051498,
+        "articles": 10330
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 18,
+        "views": 2044173,
+        "articles": 12107
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 19,
+        "views": 1994404,
+        "articles": 10344
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 17,
+        "views": 1963368,
+        "articles": 12112
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 2,
+        "views": 1953924,
+        "articles": 12145
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 16,
+        "views": 1945477,
+        "articles": 12071
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 22,
+        "views": 1913268,
+        "articles": 10346
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 20,
+        "views": 1910574,
+        "articles": 6902
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 21,
+        "views": 1909307,
+        "articles": 6897
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 23,
+        "views": 1907657,
+        "articles": 12096
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 3,
+        "views": 1905107,
+        "articles": 12100
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 18,
+        "views": 1887800,
+        "articles": 10328
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 15,
+        "views": 1887533,
+        "articles": 12094
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 1,
+        "views": 1885116,
+        "articles": 12126
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 19,
+        "views": 1854858,
+        "articles": 6900
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 0,
+        "views": 1847901,
+        "articles": 12117
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 17,
+        "views": 1809235,
+        "articles": 10320
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 2,
+        "views": 1809172,
+        "articles": 10321
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 21,
+        "views": 1799588,
+        "articles": 9268
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 20,
+        "views": 1785304,
+        "articles": 9232
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 16,
+        "views": 1784980,
+        "articles": 10293
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 22,
+        "views": 1774617,
+        "articles": 6901
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 3,
+        "views": 1767652,
+        "articles": 10316
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 23,
+        "views": 1765592,
+        "articles": 10310
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 18,
+        "views": 1760178,
+        "articles": 6886
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 20,
+        "views": 1751065,
+        "articles": 10408
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 21,
+        "views": 1749275,
+        "articles": 7984
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 14,
+        "views": 1746793,
+        "articles": 12040
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 1,
+        "views": 1746317,
+        "articles": 10331
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 20,
+        "views": 1744362,
+        "articles": 9921
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 21,
+        "views": 1744294,
+        "articles": 9864
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 21,
+        "views": 1736107,
+        "articles": 10397
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 20,
+        "views": 1735698,
+        "articles": 7972
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 19,
+        "views": 1730110,
+        "articles": 9257
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 15,
+        "views": 1726890,
+        "articles": 10299
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 4,
+        "views": 1721589,
+        "articles": 12107
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 19,
+        "views": 1718004,
+        "articles": 10408
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 0,
+        "views": 1709752,
+        "articles": 10326
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 21,
+        "views": 1696788,
+        "articles": 6744
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 19,
+        "views": 1695008,
+        "articles": 9905
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 17,
+        "views": 1688769,
+        "articles": 6879
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 22,
+        "views": 1687466,
+        "articles": 9213
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 20,
+        "views": 1686167,
+        "articles": 6735
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 19,
+        "views": 1677959,
+        "articles": 7977
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 16,
+        "views": 1664843,
+        "articles": 6873
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 2,
+        "views": 1661374,
+        "articles": 6882
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 18,
+        "views": 1657098,
+        "articles": 10408
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 18,
+        "views": 1645323,
+        "articles": 9217
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 22,
+        "views": 1637808,
+        "articles": 7966
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 22,
+        "views": 1633482,
+        "articles": 9918
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 19,
+        "views": 1629254,
+        "articles": 6719
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 3,
+        "views": 1628634,
+        "articles": 6859
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 23,
+        "views": 1628619,
+        "articles": 6876
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 15,
+        "views": 1613688,
+        "articles": 6873
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 17,
+        "views": 1608896,
+        "articles": 10398
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 22,
+        "views": 1605190,
+        "articles": 10355
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 18,
+        "views": 1604562,
+        "articles": 9841
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 1,
+        "views": 1603929,
+        "articles": 6870
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 14,
+        "views": 1598036,
+        "articles": 10276
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 18,
+        "views": 1596808,
+        "articles": 7973
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 4,
+        "views": 1596249,
+        "articles": 10318
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 22,
+        "views": 1586553,
+        "articles": 6725
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 17,
+        "views": 1582652,
+        "articles": 9187
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 2,
+        "views": 1581957,
+        "articles": 9181
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 16,
+        "views": 1579882,
+        "articles": 10371
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 16,
+        "views": 1578679,
+        "articles": 9206
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 0,
+        "views": 1574456,
+        "articles": 6880
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 18,
+        "views": 1553454,
+        "articles": 6712
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 23,
+        "views": 1547615,
+        "articles": 9195
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 2,
+        "views": 1540222,
+        "articles": 7960
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 2,
+        "views": 1539807,
+        "articles": 9859
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 3,
+        "views": 1539130,
+        "articles": 9191
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 17,
+        "views": 1537526,
+        "articles": 9823
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 17,
+        "views": 1536270,
+        "articles": 7964
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 15,
+        "views": 1533935,
+        "articles": 9196
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 15,
+        "views": 1532763,
+        "articles": 10356
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 16,
+        "views": 1529891,
+        "articles": 7948
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 1,
+        "views": 1522741,
+        "articles": 9193
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 16,
+        "views": 1517237,
+        "articles": 9805
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 13,
+        "views": 1508207,
+        "articles": 12071
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 23,
+        "views": 1507838,
+        "articles": 9799
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 23,
+        "views": 1502161,
+        "articles": 7963
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 3,
+        "views": 1499535,
+        "articles": 7945
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 5,
+        "views": 1498943,
+        "articles": 12066
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 3,
+        "views": 1496911,
+        "articles": 9842
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 17,
+        "views": 1495101,
+        "articles": 6731
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 14,
+        "views": 1494726,
+        "articles": 6857
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 16,
+        "views": 1493357,
+        "articles": 6712
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 1,
+        "views": 1488865,
+        "articles": 9861
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 0,
+        "views": 1485794,
+        "articles": 9194
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 15,
+        "views": 1484296,
+        "articles": 7952
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 1,
+        "views": 1480628,
+        "articles": 7953
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 2,
+        "views": 1480345,
+        "articles": 6702
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 4,
+        "views": 1477108,
+        "articles": 6873
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 23,
+        "views": 1473950,
+        "articles": 10346
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 15,
+        "views": 1466075,
+        "articles": 9839
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 0,
+        "views": 1462534,
+        "articles": 9842
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 23,
+        "views": 1452307,
+        "articles": 6731
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 15,
+        "views": 1447567,
+        "articles": 6726
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 3,
+        "views": 1444071,
+        "articles": 6688
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 0,
+        "views": 1443998,
+        "articles": 7944
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 2,
+        "views": 1438660,
+        "articles": 10423
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 14,
+        "views": 1429674,
+        "articles": 9138
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 14,
+        "views": 1426941,
+        "articles": 10314
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 1,
+        "views": 1423401,
+        "articles": 6712
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 0,
+        "views": 1410884,
+        "articles": 10378
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 1,
+        "views": 1410862,
+        "articles": 10381
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 3,
+        "views": 1396928,
+        "articles": 10374
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 0,
+        "views": 1389778,
+        "articles": 6714
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 4,
+        "views": 1388413,
+        "articles": 9191
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 5,
+        "views": 1387010,
+        "articles": 10317
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 14,
+        "views": 1384115,
+        "articles": 7924
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 13,
+        "views": 1376576,
+        "articles": 10274
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 14,
+        "views": 1357416,
+        "articles": 9744
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 4,
+        "views": 1355991,
+        "articles": 7936
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 14,
+        "views": 1350671,
+        "articles": 6701
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 4,
+        "views": 1348946,
+        "articles": 9851
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 4,
+        "views": 1313158,
+        "articles": 6703
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 5,
+        "views": 1289816,
+        "articles": 6870
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 13,
+        "views": 1286349,
+        "articles": 6851
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 4,
+        "views": 1282870,
+        "articles": 10360
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 6,
+        "views": 1273627,
+        "articles": 11958
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 20,
+        "views": 1258989,
+        "articles": 3578
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 13,
+        "views": 1258225,
+        "articles": 10369
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 12,
+        "views": 1256219,
+        "articles": 11964
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 21,
+        "views": 1255564,
+        "articles": 3577
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 13,
+        "views": 1249142,
+        "articles": 9173
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 19,
+        "views": 1228241,
+        "articles": 3575
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 5,
+        "views": 1224554,
+        "articles": 9181
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 21,
+        "views": 1216194,
+        "articles": 7689
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 13,
+        "views": 1205641,
+        "articles": 7932
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 20,
+        "views": 1203215,
+        "articles": 7680
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 5,
+        "views": 1193162,
+        "articles": 7952
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 13,
+        "views": 1179533,
+        "articles": 6694
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 13,
+        "views": 1174705,
+        "articles": 9798
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 6,
+        "views": 1174352,
+        "articles": 10243
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 18,
+        "views": 1168223,
+        "articles": 3581
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 5,
+        "views": 1168152,
+        "articles": 9810
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 22,
+        "views": 1167814,
+        "articles": 3586
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 19,
+        "views": 1164884,
+        "articles": 7744
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 5,
+        "views": 1164697,
+        "articles": 6703
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 5,
+        "views": 1153466,
+        "articles": 10380
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 12,
+        "views": 1146678,
+        "articles": 10219
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 22,
+        "views": 1143306,
+        "articles": 7623
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 20,
+        "views": 1125263,
+        "articles": 3188
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 17,
+        "views": 1121913,
+        "articles": 3580
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 7,
+        "views": 1121633,
+        "articles": 11901
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 19,
+        "views": 1115022,
+        "articles": 3189
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 21,
+        "views": 1115015,
+        "articles": 3178
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 16,
+        "views": 1105883,
+        "articles": 3570
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 18,
+        "views": 1102830,
+        "articles": 7653
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 2,
+        "views": 1102796,
+        "articles": 3572
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 6,
+        "views": 1101286,
+        "articles": 6838
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 2,
+        "views": 1096316,
+        "articles": 7583
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 12,
+        "views": 1092677,
+        "articles": 10308
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 11,
+        "views": 1092148,
+        "articles": 11882
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 12,
+        "views": 1078994,
+        "articles": 6829
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 23,
+        "views": 1075518,
+        "articles": 3578
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 18,
+        "views": 1073512,
+        "articles": 3187
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 3,
+        "views": 1072671,
+        "articles": 3567
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 15,
+        "views": 1069718,
+        "articles": 3571
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 1,
+        "views": 1066567,
+        "articles": 3577
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 16,
+        "views": 1066207,
+        "articles": 3174
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 17,
+        "views": 1061199,
+        "articles": 7599
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 3,
+        "views": 1060237,
+        "articles": 7572
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 16,
+        "views": 1056833,
+        "articles": 7605
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 23,
+        "views": 1056812,
+        "articles": 7597
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 1,
+        "views": 1056323,
+        "articles": 7617
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 15,
+        "views": 1052958,
+        "articles": 3168
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 20,
+        "views": 1050655,
+        "articles": 3608
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 12,
+        "views": 1050575,
+        "articles": 9085
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 21,
+        "views": 1050437,
+        "articles": 3596
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 0,
+        "views": 1047664,
+        "articles": 3568
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 17,
+        "views": 1047451,
+        "articles": 3179
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 6,
+        "views": 1035859,
+        "articles": 9088
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 19,
+        "views": 1035152,
+        "articles": 3610
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 7,
+        "views": 1029375,
+        "articles": 10187
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 8,
+        "views": 1028876,
+        "articles": 11847
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 22,
+        "views": 1026979,
+        "articles": 3172
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 15,
+        "views": 1025951,
+        "articles": 7584
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 6,
+        "views": 1025795,
+        "articles": 10277
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 0,
+        "views": 1024499,
+        "articles": 7607
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 12,
+        "views": 1012942,
+        "articles": 7896
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 10,
+        "views": 1011802,
+        "articles": 11812
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 6,
+        "views": 1006128,
+        "articles": 7889
+      },
+      {
+        "category": "American_male_film_actors",
+        "hour": 9,
+        "views": 1000158,
+        "articles": 11792
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 12,
+        "views": 998923,
+        "articles": 6677
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 11,
+        "views": 995624,
+        "articles": 10176
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 14,
+        "views": 992700,
+        "articles": 3557
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 18,
+        "views": 992081,
+        "articles": 3615
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 6,
+        "views": 987481,
+        "articles": 6673
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 6,
+        "views": 986817,
+        "articles": 9724
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 11,
+        "views": 984374,
+        "articles": 10239
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 19,
+        "views": 979889,
+        "articles": 2708
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 14,
+        "views": 978206,
+        "articles": 3171
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 4,
+        "views": 977940,
+        "articles": 3568
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 22,
+        "views": 977377,
+        "articles": 3579
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 20,
+        "views": 977345,
+        "articles": 2694
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 12,
+        "views": 975331,
+        "articles": 9715
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 7,
+        "views": 973452,
+        "articles": 6840
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 21,
+        "views": 968329,
+        "articles": 2707
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 17,
+        "views": 961121,
+        "articles": 3581
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 16,
+        "views": 960281,
+        "articles": 3571
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 7,
+        "views": 955730,
+        "articles": 10237
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 14,
+        "views": 953326,
+        "articles": 7552
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 20,
+        "views": 950065,
+        "articles": 3509
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 19,
+        "views": 944409,
+        "articles": 3502
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 11,
+        "views": 941711,
+        "articles": 6836
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 4,
+        "views": 940676,
+        "articles": 7627
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 21,
+        "views": 939865,
+        "articles": 3488
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 8,
+        "views": 938798,
+        "articles": 10169
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 18,
+        "views": 938148,
+        "articles": 2712
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 15,
+        "views": 935869,
+        "articles": 3627
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 10,
+        "views": 931110,
+        "articles": 10208
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 23,
+        "views": 930601,
+        "articles": 3181
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 10,
+        "views": 919127,
+        "articles": 10132
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 7,
+        "views": 917915,
+        "articles": 9052
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 16,
+        "views": 915751,
+        "articles": 2689
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 8,
+        "views": 915671,
+        "articles": 10095
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 18,
+        "views": 912883,
+        "articles": 3473
+      },
+      {
+        "category": "English-language_American_television_shows",
+        "hour": 9,
+        "views": 912853,
+        "articles": 10117
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 17,
+        "views": 910363,
+        "articles": 2672
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 11,
+        "views": 910278,
+        "articles": 9048
+      },
+      {
+        "category": "American_male_television_actors",
+        "hour": 9,
+        "views": 909841,
+        "articles": 10151
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 16,
+        "views": 894177,
+        "articles": 3463
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 22,
+        "views": 894112,
+        "articles": 2674
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 8,
+        "views": 892970,
+        "articles": 6807
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 23,
+        "views": 890840,
+        "articles": 3588
+      },
+      {
+        "category": "Windows_games",
+        "hour": 17,
+        "views": 890707,
+        "articles": 12193
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 2,
+        "views": 889579,
+        "articles": 3564
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 7,
+        "views": 888297,
+        "articles": 7900
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 15,
+        "views": 887596,
+        "articles": 2716
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 17,
+        "views": 885464,
+        "articles": 3470
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 22,
+        "views": 882960,
+        "articles": 3437
+      },
+      {
+        "category": "Windows_games",
+        "hour": 20,
+        "views": 881443,
+        "articles": 12228
+      },
+      {
+        "category": "Windows_games",
+        "hour": 19,
+        "views": 881141,
+        "articles": 12234
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 7,
+        "views": 880033,
+        "articles": 6688
+      },
+      {
+        "category": "Windows_games",
+        "hour": 21,
+        "views": 878401,
+        "articles": 12252
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 10,
+        "views": 876957,
+        "articles": 6794
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 11,
+        "views": 876683,
+        "articles": 7847
+      },
+      {
+        "category": "Windows_games",
+        "hour": 18,
+        "views": 874634,
+        "articles": 12236
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 2,
+        "views": 874376,
+        "articles": 3180
+      },
+      {
+        "category": "21st-century_American_male_actors",
+        "hour": 9,
+        "views": 869372,
+        "articles": 6801
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 0,
+        "views": 869179,
+        "articles": 3178
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 11,
+        "views": 866901,
+        "articles": 6632
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 7,
+        "views": 866316,
+        "articles": 9618
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 3,
+        "views": 865601,
+        "articles": 3544
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 15,
+        "views": 865208,
+        "articles": 3491
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 1,
+        "views": 864393,
+        "articles": 3159
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 14,
+        "views": 862047,
+        "articles": 3559
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 1,
+        "views": 858080,
+        "articles": 3557
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 3,
+        "views": 856205,
+        "articles": 3173
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 5,
+        "views": 856018,
+        "articles": 3566
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 13,
+        "views": 854133,
+        "articles": 3560
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 0,
+        "views": 854001,
+        "articles": 3579
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 23,
+        "views": 853735,
+        "articles": 3443
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 13,
+        "views": 850430,
+        "articles": 3191
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 11,
+        "views": 843367,
+        "articles": 9606
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 8,
+        "views": 841938,
+        "articles": 9002
+      },
+      {
+        "category": "Windows_games",
+        "hour": 16,
+        "views": 837129,
+        "articles": 12214
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 10,
+        "views": 834419,
+        "articles": 8977
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 13,
+        "views": 832569,
+        "articles": 7608
+      },
+      {
+        "category": "American_film_actresses",
+        "hour": 9,
+        "views": 820514,
+        "articles": 8950
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 5,
+        "views": 819581,
+        "articles": 7612
+      },
+      {
+        "category": "Windows_games",
+        "hour": 15,
+        "views": 818510,
+        "articles": 12205
+      },
+      {
+        "category": "Windows_games",
+        "hour": 22,
+        "views": 815077,
+        "articles": 12201
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 23,
+        "views": 812651,
+        "articles": 2696
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 8,
+        "views": 812327,
+        "articles": 7849
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 14,
+        "views": 810645,
+        "articles": 2660
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 8,
+        "views": 809080,
+        "articles": 6632
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 10,
+        "views": 804390,
+        "articles": 7847
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 2,
+        "views": 804086,
+        "articles": 2691
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 2,
+        "views": 803075,
+        "articles": 3430
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 10,
+        "views": 799830,
+        "articles": 6630
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 14,
+        "views": 797855,
+        "articles": 3427
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 8,
+        "views": 792613,
+        "articles": 9586
+      },
+      {
+        "category": "American_television_actresses",
+        "hour": 9,
+        "views": 791121,
+        "articles": 7823
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 0,
+        "views": 789880,
+        "articles": 3451
+      },
+      {
+        "category": "21st-century_American_actresses",
+        "hour": 9,
+        "views": 788664,
+        "articles": 6618
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 4,
+        "views": 788291,
+        "articles": 3155
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 1,
+        "views": 787501,
+        "articles": 3422
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 3,
+        "views": 785109,
+        "articles": 2669
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 3,
+        "views": 781872,
+        "articles": 3440
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 1,
+        "views": 781730,
+        "articles": 2677
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 4,
+        "views": 780673,
+        "articles": 3529
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 0,
+        "views": 779303,
+        "articles": 2701
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 10,
+        "views": 778078,
+        "articles": 9538
+      },
+      {
+        "category": "20th-century_American_male_actors",
+        "hour": 9,
+        "views": 768246,
+        "articles": 9537
+      },
+      {
+        "category": "Windows_games",
+        "hour": 14,
+        "views": 765988,
+        "articles": 12196
+      },
+      {
+        "category": "Windows_games",
+        "hour": 23,
+        "views": 752873,
+        "articles": 12208
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 13,
+        "views": 751426,
+        "articles": 3596
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 6,
+        "views": 728464,
+        "articles": 3556
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 5,
+        "views": 715743,
+        "articles": 3163
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 12,
+        "views": 715435,
+        "articles": 3556
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 4,
+        "views": 707588,
+        "articles": 2675
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 12,
+        "views": 706321,
+        "articles": 3154
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 4,
+        "views": 704150,
+        "articles": 3402
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 13,
+        "views": 700936,
+        "articles": 2699
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 12,
+        "views": 697347,
+        "articles": 7490
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 13,
+        "views": 697001,
+        "articles": 3489
+      },
+      {
+        "category": "Windows_games",
+        "hour": 0,
+        "views": 693478,
+        "articles": 12134
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 6,
+        "views": 690110,
+        "articles": 7520
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 5,
+        "views": 686173,
+        "articles": 3571
+      },
+      {
+        "category": "Windows_games",
+        "hour": 13,
+        "views": 685236,
+        "articles": 12173
+      },
+      {
+        "category": "Windows_games",
+        "hour": 2,
+        "views": 677282,
+        "articles": 12162
+      },
+      {
+        "category": "Windows_games",
+        "hour": 1,
+        "views": 666324,
+        "articles": 12123
+      },
+      {
+        "category": "Windows_games",
+        "hour": 3,
+        "views": 664999,
+        "articles": 12164
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 7,
+        "views": 643161,
+        "articles": 3553
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 11,
+        "views": 632946,
+        "articles": 3136
+      },
+      {
+        "category": "Windows_games",
+        "hour": 4,
+        "views": 632609,
+        "articles": 12132
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 5,
+        "views": 625669,
+        "articles": 2684
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 11,
+        "views": 623173,
+        "articles": 3542
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 6,
+        "views": 620454,
+        "articles": 3154
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 5,
+        "views": 619367,
+        "articles": 3463
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 12,
+        "views": 612970,
+        "articles": 3540
+      },
+      {
+        "category": "Windows_games",
+        "hour": 12,
+        "views": 609441,
+        "articles": 12114
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 7,
+        "views": 602496,
+        "articles": 7416
+      },
+      {
+        "category": "Windows_games",
+        "hour": 5,
+        "views": 595494,
+        "articles": 12109
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 11,
+        "views": 595414,
+        "articles": 7426
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 10,
+        "views": 593832,
+        "articles": 3140
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 8,
+        "views": 591440,
+        "articles": 3547
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 6,
+        "views": 588311,
+        "articles": 3543
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 7,
+        "views": 586683,
+        "articles": 3132
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 10,
+        "views": 579851,
+        "articles": 3530
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 9,
+        "views": 578441,
+        "articles": 3132
+      },
+      {
+        "category": "American_male_voice_actors",
+        "hour": 9,
+        "views": 575787,
+        "articles": 3527
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 12,
+        "views": 571982,
+        "articles": 3410
+      },
+      {
+        "category": "Windows_games",
+        "hour": 10,
+        "views": 569985,
+        "articles": 12073
+      },
+      {
+        "category": "Windows_games",
+        "hour": 11,
+        "views": 569674,
+        "articles": 12084
+      },
+      {
+        "category": "Grammy_Award_winners",
+        "hour": 8,
+        "views": 565086,
+        "articles": 3129
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 12,
+        "views": 565049,
+        "articles": 2672
+      },
+      {
+        "category": "Windows_games",
+        "hour": 6,
+        "views": 559642,
+        "articles": 12049
+      },
+      {
+        "category": "Windows_games",
+        "hour": 9,
+        "views": 557818,
+        "articles": 12076
+      },
+      {
+        "category": "Windows_games",
+        "hour": 8,
+        "views": 550107,
+        "articles": 12108
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 8,
+        "views": 548926,
+        "articles": 7368
+      },
+      {
+        "category": "Windows_games",
+        "hour": 7,
+        "views": 545881,
+        "articles": 12053
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 10,
+        "views": 540863,
+        "articles": 7336
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 6,
+        "views": 536333,
+        "articles": 3393
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 6,
+        "views": 534305,
+        "articles": 2642
+      },
+      {
+        "category": "20th-century_American_actresses",
+        "hour": 9,
+        "views": 532800,
+        "articles": 7328
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 11,
+        "views": 530234,
+        "articles": 3491
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 7,
+        "views": 527025,
+        "articles": 3492
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 11,
+        "views": 495055,
+        "articles": 3311
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 11,
+        "views": 494088,
+        "articles": 2629
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 10,
+        "views": 491371,
+        "articles": 3464
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 8,
+        "views": 489138,
+        "articles": 3461
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 7,
+        "views": 487044,
+        "articles": 3350
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 7,
+        "views": 485238,
+        "articles": 2612
+      },
+      {
+        "category": "American_people_of_Irish_descent",
+        "hour": 9,
+        "views": 480623,
+        "articles": 3456
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 10,
+        "views": 460359,
+        "articles": 3334
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 8,
+        "views": 456833,
+        "articles": 3344
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 10,
+        "views": 454616,
+        "articles": 2585
+      },
+      {
+        "category": "American_people_of_German_descent",
+        "hour": 9,
+        "views": 452252,
+        "articles": 3314
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 8,
+        "views": 451007,
+        "articles": 2611
+      },
+      {
+        "category": "American_people_of_English_descent",
+        "hour": 9,
+        "views": 445122,
+        "articles": 2606
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "ordinal",
+      "title": "Hour (UTC)"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative",
+      "stack": null
+    },
+    "color": {
+      "field": "category",
+      "type": "nominal",
+      "title": "Category (non-maintenance)"
+    },
+    "tooltip": [
+      {
+        "field": "category"
+      },
+      {
+        "field": "hour"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "articles"
+      }
+    ]
+  },
+  "title": "q1b_topic_time_filtered"
+}

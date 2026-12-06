@@ -1,0 +1,2199 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "category": "Articles_with_short_description",
+        "hour": 16,
+        "views": 95429280,
+        "articles": 4420183
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 20,
+        "views": 94438817,
+        "articles": 4354895
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 19,
+        "views": 94355608,
+        "articles": 4376427
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 15,
+        "views": 93263349,
+        "articles": 4388205
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 18,
+        "views": 93102866,
+        "articles": 4404801
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 17,
+        "views": 92296921,
+        "articles": 4381200
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 21,
+        "views": 92043400,
+        "articles": 4352928
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 14,
+        "views": 87323402,
+        "articles": 4325864
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 22,
+        "views": 84665492,
+        "articles": 4246690
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 13,
+        "views": 77529802,
+        "articles": 4223751
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 23,
+        "views": 76718049,
+        "articles": 4205008
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 16,
+        "views": 72081067,
+        "articles": 3123885
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 0,
+        "views": 71685025,
+        "articles": 4119295
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 20,
+        "views": 71513728,
+        "articles": 3091144
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 19,
+        "views": 71502915,
+        "articles": 3102013
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 15,
+        "views": 70606053,
+        "articles": 3100148
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 12,
+        "views": 70455048,
+        "articles": 4157195
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 18,
+        "views": 70406929,
+        "articles": 3117003
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 21,
+        "views": 69761857,
+        "articles": 3085137
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 17,
+        "views": 69732226,
+        "articles": 3097348
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 3,
+        "views": 69470255,
+        "articles": 4039496
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 2,
+        "views": 69137063,
+        "articles": 3992803
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 1,
+        "views": 68515976,
+        "articles": 3966316
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 14,
+        "views": 66203645,
+        "articles": 3056157
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 4,
+        "views": 65641603,
+        "articles": 3974472
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 11,
+        "views": 65504693,
+        "articles": 4088801
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 22,
+        "views": 64181164,
+        "articles": 3009264
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 10,
+        "views": 64043616,
+        "articles": 4061997
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 9,
+        "views": 61927583,
+        "articles": 3982135
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 5,
+        "views": 60780560,
+        "articles": 3931270
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 8,
+        "views": 60258628,
+        "articles": 3989358
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 13,
+        "views": 58804671,
+        "articles": 2982634
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 7,
+        "views": 58705430,
+        "articles": 3941613
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 23,
+        "views": 58160526,
+        "articles": 2976009
+      },
+      {
+        "category": "Articles_with_short_description",
+        "hour": 6,
+        "views": 57762851,
+        "articles": 3914708
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 0,
+        "views": 54275383,
+        "articles": 2917924
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 12,
+        "views": 53415795,
+        "articles": 2933961
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 3,
+        "views": 52557179,
+        "articles": 2854844
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 2,
+        "views": 52294096,
+        "articles": 2823207
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 1,
+        "views": 51888665,
+        "articles": 2806242
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 11,
+        "views": 49676592,
+        "articles": 2880785
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 4,
+        "views": 49638596,
+        "articles": 2805762
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 10,
+        "views": 48572449,
+        "articles": 2864430
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 9,
+        "views": 46894821,
+        "articles": 2806669
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 5,
+        "views": 45981282,
+        "articles": 2769176
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 8,
+        "views": 45489357,
+        "articles": 2809002
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 7,
+        "views": 44340554,
+        "articles": 2774171
+      },
+      {
+        "category": "Short_description_is_different_from_Wikidata",
+        "hour": 6,
+        "views": 43680806,
+        "articles": 2755524
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 16,
+        "views": 28306103,
+        "articles": 545836
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 20,
+        "views": 28149231,
+        "articles": 540209
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 19,
+        "views": 28055082,
+        "articles": 541638
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 15,
+        "views": 27743682,
+        "articles": 542085
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 16,
+        "views": 27679739,
+        "articles": 513521
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 18,
+        "views": 27423629,
+        "articles": 542863
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 21,
+        "views": 27419922,
+        "articles": 539056
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 20,
+        "views": 27395242,
+        "articles": 506760
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 19,
+        "views": 27254506,
+        "articles": 508659
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 17,
+        "views": 27232523,
+        "articles": 542550
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 15,
+        "views": 27231477,
+        "articles": 511926
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 18,
+        "views": 26754081,
+        "articles": 510547
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 21,
+        "views": 26648744,
+        "articles": 506661
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 17,
+        "views": 26625417,
+        "articles": 510877
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 16,
+        "views": 26559207,
+        "articles": 1496103
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 20,
+        "views": 26148141,
+        "articles": 1464839
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 19,
+        "views": 26071191,
+        "articles": 1476142
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 14,
+        "views": 26046133,
+        "articles": 536355
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 18,
+        "views": 25858841,
+        "articles": 1490312
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 15,
+        "views": 25827454,
+        "articles": 1485557
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 17,
+        "views": 25677578,
+        "articles": 1484545
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 14,
+        "views": 25532210,
+        "articles": 508871
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 21,
+        "views": 25391704,
+        "articles": 1465026
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 22,
+        "views": 25226493,
+        "articles": 529960
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 20,
+        "views": 24620306,
+        "articles": 566343
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 19,
+        "views": 24516418,
+        "articles": 565467
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 22,
+        "views": 24478141,
+        "articles": 499591
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 14,
+        "views": 24081623,
+        "articles": 1462722
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 21,
+        "views": 24004152,
+        "articles": 565454
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 18,
+        "views": 23686839,
+        "articles": 564271
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 22,
+        "views": 23337510,
+        "articles": 1428220
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 16,
+        "views": 23240369,
+        "articles": 555462
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 13,
+        "views": 23044796,
+        "articles": 527673
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 17,
+        "views": 23012745,
+        "articles": 555815
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 23,
+        "views": 22867360,
+        "articles": 526017
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 13,
+        "views": 22636177,
+        "articles": 502591
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 15,
+        "views": 22208403,
+        "articles": 545658
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 23,
+        "views": 22134695,
+        "articles": 497002
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 22,
+        "views": 21982875,
+        "articles": 551401
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 0,
+        "views": 21456858,
+        "articles": 518890
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 13,
+        "views": 21331578,
+        "articles": 1426743
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 23,
+        "views": 21158338,
+        "articles": 1414686
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 12,
+        "views": 20775838,
+        "articles": 520935
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 0,
+        "views": 20751527,
+        "articles": 490923
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 3,
+        "views": 20693876,
+        "articles": 511081
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 2,
+        "views": 20560785,
+        "articles": 506261
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 1,
+        "views": 20457578,
+        "articles": 506629
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 12,
+        "views": 20434746,
+        "articles": 497594
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 23,
+        "views": 20113085,
+        "articles": 544139
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 3,
+        "views": 20071757,
+        "articles": 486395
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 14,
+        "views": 20011018,
+        "articles": 528485
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 2,
+        "views": 19989101,
+        "articles": 483388
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 1,
+        "views": 19888761,
+        "articles": 482768
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 20,
+        "views": 19870205,
+        "articles": 607819
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 0,
+        "views": 19849891,
+        "articles": 1385385
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 19,
+        "views": 19609196,
+        "articles": 611185
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 21,
+        "views": 19569251,
+        "articles": 607999
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 4,
+        "views": 19503414,
+        "articles": 504104
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 12,
+        "views": 19414155,
+        "articles": 1404143
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 3,
+        "views": 19299560,
+        "articles": 1364268
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 0,
+        "views": 19279434,
+        "articles": 538109
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 11,
+        "views": 19267986,
+        "articles": 515469
+      },
+      {
+        "category": "Living_people",
+        "hour": 20,
+        "views": 19260218,
+        "articles": 789663
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 2,
+        "views": 19203754,
+        "articles": 1348118
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 16,
+        "views": 19161007,
+        "articles": 617667
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 2,
+        "views": 19151417,
+        "articles": 530630
+      },
+      {
+        "category": "Living_people",
+        "hour": 21,
+        "views": 19150943,
+        "articles": 787981
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 11,
+        "views": 19020591,
+        "articles": 493375
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 18,
+        "views": 19012717,
+        "articles": 613712
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 1,
+        "views": 18963838,
+        "articles": 1336866
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 3,
+        "views": 18929645,
+        "articles": 530777
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 4,
+        "views": 18896167,
+        "articles": 481621
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 1,
+        "views": 18887344,
+        "articles": 526956
+      },
+      {
+        "category": "Living_people",
+        "hour": 19,
+        "views": 18870645,
+        "articles": 795254
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 10,
+        "views": 18822001,
+        "articles": 511938
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 17,
+        "views": 18679035,
+        "articles": 613469
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 15,
+        "views": 18661312,
+        "articles": 611813
+      },
+      {
+        "category": "Living_people",
+        "hour": 16,
+        "views": 18636107,
+        "articles": 802679
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 10,
+        "views": 18611376,
+        "articles": 490637
+      },
+      {
+        "category": "Living_people",
+        "hour": 18,
+        "views": 18451082,
+        "articles": 799247
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 4,
+        "views": 18236404,
+        "articles": 1342663
+      },
+      {
+        "category": "Living_people",
+        "hour": 15,
+        "views": 18231390,
+        "articles": 801458
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 9,
+        "views": 18202942,
+        "articles": 505131
+      },
+      {
+        "category": "Living_people",
+        "hour": 17,
+        "views": 18159974,
+        "articles": 795017
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 11,
+        "views": 18028706,
+        "articles": 1381839
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 5,
+        "views": 18028584,
+        "articles": 498845
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 9,
+        "views": 18017752,
+        "articles": 485814
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 20,
+        "views": 18008227,
+        "articles": 298934
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 22,
+        "views": 17984448,
+        "articles": 593634
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 21,
+        "views": 17818317,
+        "articles": 297845
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 16,
+        "views": 17721449,
+        "articles": 301527
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 8,
+        "views": 17669129,
+        "articles": 505487
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 10,
+        "views": 17609059,
+        "articles": 1371090
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 19,
+        "views": 17579489,
+        "articles": 299064
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 5,
+        "views": 17514827,
+        "articles": 479424
+      },
+      {
+        "category": "Living_people",
+        "hour": 22,
+        "views": 17489694,
+        "articles": 769105
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 14,
+        "views": 17431381,
+        "articles": 603099
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 15,
+        "views": 17391793,
+        "articles": 301172
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 4,
+        "views": 17390535,
+        "articles": 517736
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 8,
+        "views": 17386406,
+        "articles": 485579
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 7,
+        "views": 17255911,
+        "articles": 500604
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 18,
+        "views": 17211463,
+        "articles": 300817
+      },
+      {
+        "category": "Living_people",
+        "hour": 14,
+        "views": 17152839,
+        "articles": 792887
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 9,
+        "views": 17077597,
+        "articles": 1346048
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 17,
+        "views": 17053972,
+        "articles": 299709
+      },
+      {
+        "category": "Webarchive_template_wayback_links",
+        "hour": 6,
+        "views": 17000919,
+        "articles": 497904
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 7,
+        "views": 16971590,
+        "articles": 481586
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 5,
+        "views": 16850475,
+        "articles": 1330311
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 8,
+        "views": 16753936,
+        "articles": 1349042
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 13,
+        "views": 16749819,
+        "articles": 501245
+      },
+      {
+        "category": "All_articles_with_unsourced_statements",
+        "hour": 6,
+        "views": 16626221,
+        "articles": 479341
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 22,
+        "views": 16388786,
+        "articles": 293404
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 14,
+        "views": 16325628,
+        "articles": 299333
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 7,
+        "views": 16313704,
+        "articles": 1334217
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 23,
+        "views": 16251335,
+        "articles": 590672
+      },
+      {
+        "category": "Short_description_matches_Wikidata",
+        "hour": 6,
+        "views": 16000547,
+        "articles": 1324356
+      },
+      {
+        "category": "Living_people",
+        "hour": 23,
+        "views": 15671452,
+        "articles": 765761
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 5,
+        "views": 15471942,
+        "articles": 500975
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 13,
+        "views": 15415621,
+        "articles": 589605
+      },
+      {
+        "category": "Living_people",
+        "hour": 13,
+        "views": 15220210,
+        "articles": 772856
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 0,
+        "views": 15196544,
+        "articles": 579114
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 2,
+        "views": 14800482,
+        "articles": 560870
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 3,
+        "views": 14797473,
+        "articles": 567552
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 23,
+        "views": 14630623,
+        "articles": 290476
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 1,
+        "views": 14621906,
+        "articles": 559376
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 20,
+        "views": 14557222,
+        "articles": 292335
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 16,
+        "views": 14453079,
+        "articles": 296091
+      },
+      {
+        "category": "Living_people",
+        "hour": 0,
+        "views": 14430519,
+        "articles": 754375
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 13,
+        "views": 14415306,
+        "articles": 295157
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 19,
+        "views": 14402653,
+        "articles": 293124
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 12,
+        "views": 14235076,
+        "articles": 472787
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 21,
+        "views": 14234624,
+        "articles": 291529
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 15,
+        "views": 14185244,
+        "articles": 294960
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 20,
+        "views": 14100028,
+        "articles": 219349
+      },
+      {
+        "category": "Living_people",
+        "hour": 2,
+        "views": 14052408,
+        "articles": 710890
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 18,
+        "views": 14029494,
+        "articles": 294470
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 19,
+        "views": 14026675,
+        "articles": 220233
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 16,
+        "views": 14015355,
+        "articles": 221739
+      },
+      {
+        "category": "Living_people",
+        "hour": 3,
+        "views": 14006251,
+        "articles": 722020
+      },
+      {
+        "category": "Living_people",
+        "hour": 12,
+        "views": 13925855,
+        "articles": 770584
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 17,
+        "views": 13880520,
+        "articles": 294525
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 4,
+        "views": 13823540,
+        "articles": 557138
+      },
+      {
+        "category": "Living_people",
+        "hour": 1,
+        "views": 13795959,
+        "articles": 712148
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 12,
+        "views": 13742609,
+        "articles": 579902
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 6,
+        "views": 13732754,
+        "articles": 481015
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 21,
+        "views": 13731999,
+        "articles": 219290
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 15,
+        "views": 13662901,
+        "articles": 220919
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 18,
+        "views": 13635829,
+        "articles": 220984
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 17,
+        "views": 13502454,
+        "articles": 220482
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 15,
+        "views": 13491205,
+        "articles": 330944
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 16,
+        "views": 13460033,
+        "articles": 330951
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 0,
+        "views": 13458641,
+        "articles": 287019
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 14,
+        "views": 13279021,
+        "articles": 291580
+      },
+      {
+        "category": "Living_people",
+        "hour": 4,
+        "views": 13108605,
+        "articles": 709232
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 22,
+        "views": 13100575,
+        "articles": 286539
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 21,
+        "views": 13078546,
+        "articles": 319696
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 20,
+        "views": 13068483,
+        "articles": 318790
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 2,
+        "views": 13007775,
+        "articles": 280852
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 14,
+        "views": 12994364,
+        "articles": 329024
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 3,
+        "views": 12962071,
+        "articles": 283302
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 12,
+        "views": 12947207,
+        "articles": 291530
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 7,
+        "views": 12883850,
+        "articles": 464815
+      },
+      {
+        "category": "Living_people",
+        "hour": 11,
+        "views": 12848715,
+        "articles": 755764
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 1,
+        "views": 12834360,
+        "articles": 280200
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 14,
+        "views": 12706521,
+        "articles": 219060
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 19,
+        "views": 12695314,
+        "articles": 319406
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 11,
+        "views": 12623414,
+        "articles": 454277
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 11,
+        "views": 12596306,
+        "articles": 572501
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 22,
+        "views": 12593827,
+        "articles": 216348
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 5,
+        "views": 12575620,
+        "articles": 548941
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 17,
+        "views": 12573863,
+        "articles": 323652
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 16,
+        "views": 12467013,
+        "articles": 317417
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 18,
+        "views": 12423224,
+        "articles": 321470
+      },
+      {
+        "category": "Living_people",
+        "hour": 10,
+        "views": 12411330,
+        "articles": 746720
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 8,
+        "views": 12329538,
+        "articles": 453040
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 15,
+        "views": 12286268,
+        "articles": 317277
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 19,
+        "views": 12266486,
+        "articles": 315385
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 20,
+        "views": 12259896,
+        "articles": 314643
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 22,
+        "views": 12170084,
+        "articles": 312045
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 4,
+        "views": 12145851,
+        "articles": 279751
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 10,
+        "views": 12136033,
+        "articles": 566003
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 10,
+        "views": 12125652,
+        "articles": 445590
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_American_English",
+        "hour": 9,
+        "views": 12081074,
+        "articles": 439171
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 18,
+        "views": 12052694,
+        "articles": 316804
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 11,
+        "views": 12045385,
+        "articles": 287302
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 17,
+        "views": 12020280,
+        "articles": 315833
+      },
+      {
+        "category": "Living_people",
+        "hour": 5,
+        "views": 11981657,
+        "articles": 704259
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 21,
+        "views": 11893739,
+        "articles": 314406
+      },
+      {
+        "category": "Living_people",
+        "hour": 9,
+        "views": 11887547,
+        "articles": 729095
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 13,
+        "views": 11795182,
+        "articles": 322925
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 23,
+        "views": 11762197,
+        "articles": 284786
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 13,
+        "views": 11742097,
+        "articles": 286014
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 10,
+        "views": 11736782,
+        "articles": 286420
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 6,
+        "views": 11629991,
+        "articles": 546843
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 9,
+        "views": 11611226,
+        "articles": 557113
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 14,
+        "views": 11551165,
+        "articles": 314234
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 16,
+        "views": 11508237,
+        "articles": 868276
+      },
+      {
+        "category": "Living_people",
+        "hour": 8,
+        "views": 11441398,
+        "articles": 726228
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 9,
+        "views": 11423860,
+        "articles": 282773
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 23,
+        "views": 11419270,
+        "articles": 215242
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 7,
+        "views": 11411103,
+        "articles": 551209
+      },
+      {
+        "category": "Articles_with_hCards",
+        "hour": 8,
+        "views": 11409462,
+        "articles": 557150
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 15,
+        "views": 11331346,
+        "articles": 863481
+      },
+      {
+        "category": "Living_people",
+        "hour": 7,
+        "views": 11266904,
+        "articles": 718320
+      },
+      {
+        "category": "Living_people",
+        "hour": 6,
+        "views": 11256683,
+        "articles": 707681
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 20,
+        "views": 11227841,
+        "articles": 133707
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 16,
+        "views": 11199951,
+        "articles": 135683
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 13,
+        "views": 11193343,
+        "articles": 215949
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 19,
+        "views": 11169309,
+        "articles": 134224
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 19,
+        "views": 11148290,
+        "articles": 858833
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 5,
+        "views": 11131788,
+        "articles": 277723
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 18,
+        "views": 11109054,
+        "articles": 866895
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 20,
+        "views": 11077961,
+        "articles": 855365
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 17,
+        "views": 11036735,
+        "articles": 861037
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 15,
+        "views": 10996026,
+        "articles": 135085
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 12,
+        "views": 10982984,
+        "articles": 321689
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 8,
+        "views": 10970108,
+        "articles": 281929
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 21,
+        "views": 10946867,
+        "articles": 133177
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 0,
+        "views": 10918842,
+        "articles": 280600
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 18,
+        "views": 10876657,
+        "articles": 134767
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 22,
+        "views": 10859224,
+        "articles": 308847
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 17,
+        "views": 10762954,
+        "articles": 134765
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 0,
+        "views": 10730109,
+        "articles": 212719
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 7,
+        "views": 10691829,
+        "articles": 278946
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 21,
+        "views": 10658131,
+        "articles": 851639
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 12,
+        "views": 10610005,
+        "articles": 282488
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 23,
+        "views": 10609885,
+        "articles": 307455
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 14,
+        "views": 10577359,
+        "articles": 850280
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 3,
+        "views": 10515304,
+        "articles": 276667
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 11,
+        "views": 10505149,
+        "articles": 321314
+      },
+      {
+        "category": "Commons_category_link_from_Wikidata",
+        "hour": 6,
+        "views": 10504015,
+        "articles": 276855
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 2,
+        "views": 10458004,
+        "articles": 274193
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 3,
+        "views": 10425478,
+        "articles": 210333
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 2,
+        "views": 10356422,
+        "articles": 209499
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 1,
+        "views": 10354174,
+        "articles": 273553
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 14,
+        "views": 10334233,
+        "articles": 134045
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 1,
+        "views": 10266571,
+        "articles": 208877
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 13,
+        "views": 10247874,
+        "articles": 309214
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 10,
+        "views": 10164827,
+        "articles": 318066
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 22,
+        "views": 10052593,
+        "articles": 131461
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 12,
+        "views": 10047168,
+        "articles": 212956
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 4,
+        "views": 9920911,
+        "articles": 272844
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 11,
+        "views": 9858818,
+        "articles": 278682
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 4,
+        "views": 9828094,
+        "articles": 208179
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 23,
+        "views": 9805286,
+        "articles": 304698
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 22,
+        "views": 9707055,
+        "articles": 824983
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 10,
+        "views": 9555450,
+        "articles": 276735
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 9,
+        "views": 9539520,
+        "articles": 309296
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 11,
+        "views": 9317992,
+        "articles": 210761
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 0,
+        "views": 9295366,
+        "articles": 297846
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 9,
+        "views": 9251830,
+        "articles": 272777
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 12,
+        "views": 9239598,
+        "articles": 305665
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 13,
+        "views": 9209265,
+        "articles": 824911
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 13,
+        "views": 9172893,
+        "articles": 131949
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 0,
+        "views": 9143352,
+        "articles": 299518
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 23,
+        "views": 9121636,
+        "articles": 130935
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 5,
+        "views": 9120716,
+        "articles": 270620
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 5,
+        "views": 9061532,
+        "articles": 207022
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 10,
+        "views": 9022349,
+        "articles": 209363
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 8,
+        "views": 8982540,
+        "articles": 273283
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 3,
+        "views": 8902302,
+        "articles": 293438
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 2,
+        "views": 8843829,
+        "articles": 292197
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 1,
+        "views": 8785822,
+        "articles": 291616
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 9,
+        "views": 8781994,
+        "articles": 207344
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 7,
+        "views": 8766071,
+        "articles": 270549
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 23,
+        "views": 8700664,
+        "articles": 807404
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 11,
+        "views": 8605162,
+        "articles": 301963
+      },
+      {
+        "category": "All_articles_with_dead_external_links",
+        "hour": 6,
+        "views": 8585169,
+        "articles": 270084
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 8,
+        "views": 8573621,
+        "articles": 207791
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 0,
+        "views": 8569615,
+        "articles": 129002
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 8,
+        "views": 8551366,
+        "articles": 299649
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 7,
+        "views": 8505551,
+        "articles": 206748
+      },
+      {
+        "category": "CS1_maint:_deprecated_archival_service",
+        "hour": 6,
+        "views": 8479490,
+        "articles": 206352
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 1,
+        "views": 8445584,
+        "articles": 281666
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 12,
+        "views": 8424529,
+        "articles": 805909
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 10,
+        "views": 8391800,
+        "articles": 300377
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 4,
+        "views": 8386160,
+        "articles": 289954
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 2,
+        "views": 8335503,
+        "articles": 278353
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 3,
+        "views": 8324649,
+        "articles": 127683
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 12,
+        "views": 8300788,
+        "articles": 130798
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 3,
+        "views": 8280086,
+        "articles": 280826
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 2,
+        "views": 8264213,
+        "articles": 126877
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 1,
+        "views": 8167685,
+        "articles": 126421
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 9,
+        "views": 8084499,
+        "articles": 296450
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 0,
+        "views": 8069169,
+        "articles": 783781
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 4,
+        "views": 7849436,
+        "articles": 126542
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 4,
+        "views": 7846062,
+        "articles": 274537
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 11,
+        "views": 7813888,
+        "articles": 786028
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 5,
+        "views": 7790142,
+        "articles": 287583
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 8,
+        "views": 7773325,
+        "articles": 295277
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 7,
+        "views": 7750990,
+        "articles": 286895
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 3,
+        "views": 7750326,
+        "articles": 766780
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 2,
+        "views": 7733927,
+        "articles": 761121
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 11,
+        "views": 7707358,
+        "articles": 129496
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 1,
+        "views": 7692852,
+        "articles": 752952
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 10,
+        "views": 7581260,
+        "articles": 779511
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 7,
+        "views": 7566996,
+        "articles": 290485
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 10,
+        "views": 7487600,
+        "articles": 128811
+      },
+      {
+        "category": "Commons_category_link_is_on_Wikidata",
+        "hour": 6,
+        "views": 7409355,
+        "articles": 287428
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 5,
+        "views": 7337505,
+        "articles": 273719
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 4,
+        "views": 7310546,
+        "articles": 757079
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 9,
+        "views": 7274242,
+        "articles": 758838
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 5,
+        "views": 7259336,
+        "articles": 126399
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 9,
+        "views": 7242052,
+        "articles": 127496
+      },
+      {
+        "category": "All_Wikipedia_articles_written_in_British_English",
+        "hour": 6,
+        "views": 7216988,
+        "articles": 277191
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 8,
+        "views": 7038630,
+        "articles": 127555
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 8,
+        "views": 7005316,
+        "articles": 761478
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 7,
+        "views": 6927959,
+        "articles": 126434
+      },
+      {
+        "category": "CS1:_unfit_URL",
+        "hour": 6,
+        "views": 6846079,
+        "articles": 126062
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 5,
+        "views": 6788412,
+        "articles": 747131
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 7,
+        "views": 6711731,
+        "articles": 748563
+      },
+      {
+        "category": "Pages_using_gadget_WikiMiniAtlas",
+        "hour": 6,
+        "views": 6532098,
+        "articles": 741583
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "ordinal",
+      "title": "Hour (UTC)"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative",
+      "stack": null
+    },
+    "color": {
+      "field": "category",
+      "type": "nominal"
+    },
+    "tooltip": [
+      {
+        "field": "category"
+      },
+      {
+        "field": "hour"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "articles"
+      }
+    ]
+  },
+  "title": "q1_topic_time"
+}

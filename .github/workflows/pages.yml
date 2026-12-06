@@ -1,7 +1,7 @@
-# Publishes the already-built site/ directory (see `just pipeline::site` /
+# Publishes the already-built results/site/ directory (see `just pipeline::site` /
 # src/pipeline/site.py) to GitHub Pages. Doesn't run the Spark pipeline --
-# site/ is committed, static output copied from data/gold/*, which is
-# gitignored and multi-GB. Regenerate and commit site/ locally after any
+# results/site/ is committed, static output copied from data/gold/*, which is
+# gitignored and multi-GB. Regenerate and commit results/site/ locally after any
 # gold rebuild, then push, to update the published charts.
 #
 # One-time manual step this workflow depends on: repo Settings -> Pages ->
@@ -12,7 +12,7 @@ on:
   push:
     branches: [master]
     paths:
-      - "site/**"
+      - "results/site/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -35,6 +35,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: results/site
       - id: deployment
         uses: actions/deploy-pages@v4

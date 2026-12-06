@@ -1,0 +1,206 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-10-03T12:00:00",
+        "views": 259761,
+        "avg_views": 72129.6317204301,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-10-03T13:00:00",
+        "views": 246713,
+        "avg_views": 72129.6317204301,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-10-03T14:00:00",
+        "views": 241240,
+        "avg_views": 72129.6317204301,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Patrick_Stewart",
+        "ts": "2026-10-29T21:00:00",
+        "views": 232944,
+        "avg_views": 1302.4301075268818,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-10-03T15:00:00",
+        "views": 222245,
+        "avg_views": 72129.6317204301,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Snapchat",
+        "ts": "2026-10-10T23:00:00",
+        "views": 102684,
+        "avg_views": 166.55241935483872,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Patrick_Stewart",
+        "ts": "2026-10-29T22:00:00",
+        "views": 95605,
+        "avg_views": 1302.4301075268818,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "RJ_Mitte",
+        "ts": "2026-10-12T22:00:00",
+        "views": 87203,
+        "avg_views": 996.7715053763441,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Patrick_Stewart",
+        "ts": "2026-10-29T20:00:00",
+        "views": 63460,
+        "avg_views": 1302.4301075268818,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Patrick_Stewart",
+        "ts": "2026-10-29T23:00:00",
+        "views": 57182,
+        "avg_views": 1302.4301075268818,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "RJ_Mitte",
+        "ts": "2026-10-12T23:00:00",
+        "views": 48518,
+        "avg_views": 996.7715053763441,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "RJ_Mitte",
+        "ts": "2026-10-12T21:00:00",
+        "views": 41626,
+        "avg_views": 996.7715053763441,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_Ballon_d'Or",
+        "ts": "2026-10-26T23:00:00",
+        "views": 40489,
+        "avg_views": 325.61424731182797,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_Brazilian_general_election",
+        "ts": "2026-10-26T01:00:00",
+        "views": 40125,
+        "avg_views": 970.366935483871,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Patrick_Stewart",
+        "ts": "2026-10-30T00:00:00",
+        "views": 38034,
+        "avg_views": 1302.4301075268818,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Katie_Zacharia",
+        "ts": "2026-10-16T19:00:00",
+        "views": 35543,
+        "avg_views": 1637.6660412757974,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Navi_Pillay",
+        "ts": "2026-10-09T10:00:00",
+        "views": 34090,
+        "avg_views": 362.3944530046225,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "RJ_Mitte",
+        "ts": "2026-10-13T00:00:00",
+        "views": 31745,
+        "avg_views": 996.7715053763441,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Mike_Ditka",
+        "ts": "2026-10-09T16:00:00",
+        "views": 30887,
+        "avg_views": 309.8223418573351,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_Brazilian_general_election",
+        "ts": "2026-10-26T00:00:00",
+        "views": 30648,
+        "avg_views": 970.366935483871,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "ts",
+      "type": "temporal",
+      "title": "Spike hour"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "news_match",
+      "type": "nominal",
+      "sort": [
+        "near an ITN edit",
+        "no ITN edit nearby",
+        "no ITN data for this hour"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "page_title"
+      },
+      {
+        "field": "ts"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "hours_from_nearest_news"
+      }
+    ]
+  },
+  "title": "q2_spikes_news"
+}

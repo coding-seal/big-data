@@ -1,0 +1,206 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "page_title": "Nahui_Ollin",
+        "ts": "2026-09-25T03:00:00",
+        "views": 55226,
+        "avg_views": 320.91903409090907,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Nahui_Ollin",
+        "ts": "2026-09-25T02:00:00",
+        "views": 44474,
+        "avg_views": 320.91903409090907,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-21T18:00:00",
+        "views": 43821,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Nahui_Ollin",
+        "ts": "2026-09-25T04:00:00",
+        "views": 37966,
+        "avg_views": 320.91903409090907,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Nahui_Ollin",
+        "ts": "2026-09-25T01:00:00",
+        "views": 24517,
+        "avg_views": 320.91903409090907,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Killing_of_the_Clancy_children",
+        "ts": "2026-09-04T19:00:00",
+        "views": 22496,
+        "avg_views": 1679.5277777777778,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Killing_of_the_Clancy_children",
+        "ts": "2026-09-04T17:00:00",
+        "views": 21704,
+        "avg_views": 1679.5277777777778,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Elena_Rybakina",
+        "ts": "2026-09-12T23:00:00",
+        "views": 20866,
+        "avg_views": 356.9486111111111,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T01:00:00",
+        "views": 20669,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T00:00:00",
+        "views": 20556,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Killing_of_the_Clancy_children",
+        "ts": "2026-09-04T16:00:00",
+        "views": 20492,
+        "avg_views": 1679.5277777777778,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T02:00:00",
+        "views": 20296,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T03:00:00",
+        "views": 20218,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T04:00:00",
+        "views": 20093,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Killing_of_the_Clancy_children",
+        "ts": "2026-09-04T20:00:00",
+        "views": 20052,
+        "avg_views": 1679.5277777777778,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Christa_Pike",
+        "ts": "2026-09-30T15:00:00",
+        "views": 19629,
+        "avg_views": 508.7597222222222,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Christa_Pike",
+        "ts": "2026-09-30T16:00:00",
+        "views": 19605,
+        "avg_views": 508.7597222222222,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T05:00:00",
+        "views": 19428,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "September_11_attacks",
+        "ts": "2026-09-11T15:00:00",
+        "views": 18790,
+        "avg_views": 1225.0333333333333,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": ".xyz",
+        "ts": "2026-09-01T06:00:00",
+        "views": 18660,
+        "avg_views": 702.5055555555556,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "ts",
+      "type": "temporal",
+      "title": "Spike hour"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "news_match",
+      "type": "nominal",
+      "sort": [
+        "near an ITN edit",
+        "no ITN edit nearby",
+        "no ITN data for this hour"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "page_title"
+      },
+      {
+        "field": "ts"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "hours_from_nearest_news"
+      }
+    ]
+  },
+  "title": "q2_spikes_news"
+}

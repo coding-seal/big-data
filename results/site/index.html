@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Трафик просмотров Википедии: находки</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+
+<style>
+:root {
+  --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e;
+  --muted: #898781; --border: rgba(11,11,11,0.10);
+  --caveat-ink: #7a4a00; --caveat-border: #e0a040;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #ffffff; --ink-2: #c3c2b7;
+    --muted: #898781; --border: rgba(255,255,255,0.10);
+    --caveat-ink: #f0c080; --caveat-border: #c98500;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--page); color: var(--ink);
+  margin: 0; padding: 0;
+  line-height: 1.5;
+}
+.layout { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 1rem; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 3rem; }
+.sidebar { position: sticky; top: 1.25rem; align-self: start; }
+.site-name { display: block; color: var(--ink); font-size: 0.95rem; font-weight: 700; line-height: 1.2; text-decoration: none; margin-bottom: 1.25rem; }
+.site-nav h2 { color: var(--muted); font-size: 0.7rem; letter-spacing: 0.08em; margin: 1.1rem 0 0.35rem; text-transform: uppercase; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; }
+.site-nav a { color: var(--ink-2); display: block; font-size: 0.88rem; padding: 0.25rem 0; text-decoration: none; }
+.site-nav a:hover { color: var(--ink); text-decoration: underline; }
+.content { min-width: 0; }
+.page-header { border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; padding-bottom: 1.25rem; }
+h1 { margin: 0 0 0.3rem; font-size: 1.8rem; letter-spacing: -0.01em; }
+.subtitle { color: var(--ink-2); margin: 0 0 1rem; }
+.subtitle a { color: inherit; text-decoration: underline; }
+.intro { color: var(--ink-2); margin: 0 0 1.25rem; }
+.wiki-section {
+  margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1.5rem;
+  scroll-margin-top: 1rem;
+}
+.page-header + .wiki-section { border-top: 0; margin-top: 0; padding-top: 0; }
+.project-overview { display: grid; gap: 1rem; }
+.project-overview section { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem 1.25rem; }
+.project-overview h2 { font-size: 1.05rem; margin: 0 0 0.45rem; }
+.project-overview p { color: var(--ink-2); margin: 0; }
+.project-overview ul { color: var(--ink-2); margin: 0; padding-left: 1.2rem; }
+.wiki-section h2 { margin: 0 0 0.2rem; font-size: 1.3rem; }
+.window { color: var(--muted); font-size: 0.85rem; margin: 0 0 1rem; }
+.quicknav { display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 0 0 0.75rem; padding: 0; list-style: none; }
+.quicknav a {
+  background: var(--surface); border: 1px solid var(--ink-2); border-radius: 7px;
+  color: var(--ink); display: block; font-size: 0.85rem; font-weight: 650;
+  min-width: 2.8rem; padding: 0.4rem 0.7rem; text-align: center; text-decoration: none;
+}
+.quicknav a:hover { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.quicknav a:focus-visible { outline: 3px solid var(--caveat-border); outline-offset: 2px; }
+.chart-card {
+  margin: 1.5rem 0; padding: 1.25rem 1.5rem; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 12px;
+  scroll-margin-top: 1rem;
+}
+.chart-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.summary { color: var(--ink-2); margin: 0 0 1rem; }
+.caption { color: var(--ink-2); font-size: 0.9rem; margin: 1rem 0 0; }
+.caveat {
+  color: var(--caveat-ink); font-size: 0.85rem; margin: 1rem 0 0;
+  border-left: 3px solid var(--caveat-border); padding-left: 0.75rem;
+}
+.chart { width: 100%; overflow-x: auto; scroll-margin-top: 1rem; }
+.chart .vega-embed { display: table; margin-inline: auto; }
+.chart > canvas, .chart > svg { display: block; margin-inline: auto; }
+.archive { margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1.5rem; }
+.archive h2 { margin: 0 0 0.2rem; font-size: 1.3rem; }
+.archive-intro { color: var(--ink-2); margin: 0 0 1rem; }
+.month-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 0.65rem; padding: 0; list-style: none; }
+.month-list a { display: block; color: var(--ink); text-decoration: none; padding: 0.9rem 1rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.month-list a:hover { border-color: var(--ink-2); }
+.month-status { display: block; color: var(--muted); font-size: 0.85rem; font-weight: 400; margin-top: 0.2rem; }
+.back { margin: 0 0 1.25rem; }
+.back a { color: var(--ink-2); }
+footer { border-top: 1px solid var(--border); margin: 3rem 0 1.5rem; padding-top: 1rem; color: var(--muted); font-size: 0.8rem; }
+footer a { color: inherit; }
+@media (max-width: 720px) {
+  .layout { display: block; padding-top: 1.25rem; }
+  .sidebar { position: static; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; padding-bottom: 1rem; }
+  .site-name { margin-bottom: 0.75rem; }
+  .site-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+  .site-nav h2 { margin: 0; width: 100%; }
+  .site-nav ul { display: flex; flex-wrap: wrap; gap: 0.2rem 0.75rem; }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <a class="site-name" href="./">Трафик просмотров Википедии</a>
+  <nav class="site-nav" aria-label="Разделы сайта">
+    <h2>Английская Википедия</h2>
+    <ul>
+      <li><a href="enwiki/">Последняя неделя</a></li>
+      <li><a href="monthly/2026-10/">2026-10</a></li><li><a href="monthly/2026-09/">2026-09</a></li><li><a href="monthly/2026-08/">2026-08</a></li><li><a href="monthly/2026-07/">2026-07</a></li><li><a href="monthly/2026-06/">2026-06</a></li><li><a href="monthly/2026-05/">2026-05</a></li><li><a href="monthly/2026-04/">2026-04</a></li>
+    </ul>
+    <h2>Simple English Wikipedia</h2>
+    <ul><li><a href="simplewiki/">Последняя неделя</a></li></ul>
+  </nav>
+</aside>
+<main class="content">
+<header class="page-header">
+<h1>Анализ трафика Википедии</h1>
+
+
+
+
+
+</header>
+
+
+<div class="project-overview">
+  <section><h2>О проекте</h2><p>Исследование просмотров статей Википедии на Spark. Пайплайн скачивает открытые дампы Wikimedia, приводит их к таблицам и строит интерактивные графики для исследовательских вопросов.</p></section>
+  <section><h2>Исследовательские вопросы</h2><ul><li>Q1: как просмотры распределяются между категориями и часами суток?</li><li>Q2: связаны ли всплески просмотров с новостями?</li><li>Q3: как затухает интерес после пикового часа?</li><li>Q4: как длина и число правок статьи связаны с просмотрами?</li><li>Q5: меняется ли трафик по дням недели?</li></ul></section>
+  <section><h2>Данные и метод</h2><p>Используются почасовые pageviews, дампы страниц и перенаправлений, история правок и данные блока In the news. Подробнее: <a href="https://github.com/Coding-Seal/big-data/tree/master/docs/sources">источники данных</a>.</p></section>
+  <section><h2>Результаты</h2><p>Откройте нужную Википедию и период в меню слева. Для английской Википедии доступны последняя неделя и сохранённые помесячные результаты.</p></section>
+</div>
+
+
+
+
+
+
+<footer><a href="https://github.com/Coding-Seal/big-data">Код проекта на GitHub</a> · <a href="https://github.com/Coding-Seal/big-data/tree/master/docs/sources">Источники данных</a> · <a href="https://dumps.wikimedia.org/">Wikimedia Dumps</a></footer>
+<script>
+const specs = [];
+const lightConfig = {"background": "#fcfcfb", "mark": {"color": "#2a78d6"}, "range": {"category": ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#4a3aa7", "#e34948"]}, "axis": {"labelColor": "#52514e", "titleColor": "#0b0b0b", "domainColor": "#c3c2b7", "tickColor": "#c3c2b7", "gridColor": "#e1e0d9", "labelLimit": 500}, "legend": {"labelColor": "#52514e", "titleColor": "#0b0b0b", "labelLimit": 500}, "header": {"labelColor": "#0b0b0b", "titleColor": "#0b0b0b", "labelLimit": 500}, "title": {"color": "#0b0b0b"}, "view": {"stroke": "transparent"}};
+const darkConfig = {"background": "#1a1a19", "mark": {"color": "#3987e5"}, "range": {"category": ["#3987e5", "#d95926", "#199e70", "#c98500", "#d55181", "#008300", "#9085e9", "#e66767"]}, "axis": {"labelColor": "#c3c2b7", "titleColor": "#ffffff", "domainColor": "#383835", "tickColor": "#383835", "gridColor": "#2c2c2a", "labelLimit": 500}, "legend": {"labelColor": "#c3c2b7", "titleColor": "#ffffff", "labelLimit": 500}, "header": {"labelColor": "#ffffff", "titleColor": "#ffffff", "labelLimit": 500}, "title": {"color": "#ffffff"}, "view": {"stroke": "transparent"}};
+const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+const config = isDark ? darkConfig : lightConfig;
+const render = ({ id, url }) => vegaEmbed('#' + id, url, { actions: false, config });
+specs.forEach(render);
+</script>
+</main>
+</div>
+</body>
+</html>

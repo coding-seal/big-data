@@ -1,0 +1,86 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "length_bucket": "<1KB",
+        "articles": 610675,
+        "avg_views": 20.47732427232161,
+        "pct_viewed": 0.9908494698489376,
+        "avg_length": 530.6667965775576,
+        "avg_revisions": 16.400993292951796,
+        "avg_views_if_viewed": 20.666433091439742
+      },
+      {
+        "length_bucket": "1-5KB",
+        "articles": 3072861,
+        "avg_views": 48.151313385148235,
+        "pct_viewed": 0.990823210031303,
+        "avg_length": 2863.6694793549073,
+        "avg_revisions": 38.18433277716431,
+        "avg_views_if_viewed": 48.59728042061812
+      },
+      {
+        "length_bucket": "5-20KB",
+        "articles": 2816283,
+        "avg_views": 213.49094107374862,
+        "pct_viewed": 0.9884510896099575,
+        "avg_length": 9610.675994209389,
+        "avg_revisions": 109.76754079286236,
+        "avg_views_if_viewed": 215.9853363690378
+      },
+      {
+        "length_bucket": "20KB+",
+        "articles": 760879,
+        "avg_views": 1615.6471804321054,
+        "pct_viewed": 0.9916070755008353,
+        "avg_length": 45725.67680143623,
+        "avg_revisions": 589.5451103055468,
+        "avg_views_if_viewed": 1629.3219565986694
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "length_bucket",
+      "type": "ordinal",
+      "title": "Article length",
+      "sort": [
+        "<1KB",
+        "1-5KB",
+        "5-20KB",
+        "20KB+"
+      ]
+    },
+    "y": {
+      "field": "avg_views",
+      "type": "quantitative",
+      "title": "Avg views per article (excl. Main_Page)"
+    },
+    "tooltip": [
+      {
+        "field": "length_bucket"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "pct_viewed"
+      },
+      {
+        "field": "avg_views_if_viewed"
+      },
+      {
+        "field": "avg_length"
+      },
+      {
+        "field": "avg_revisions"
+      },
+      {
+        "field": "articles"
+      }
+    ]
+  },
+  "title": "q4b_length_no_mainpage"
+}

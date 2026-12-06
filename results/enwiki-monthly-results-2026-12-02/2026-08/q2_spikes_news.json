@@ -1,0 +1,206 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "page_title": "Roblox",
+        "ts": "2026-08-10T04:00:00",
+        "views": 1894581,
+        "avg_views": 2684.9865591397847,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-23T01:00:00",
+        "views": 395880,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Dolly_Parton",
+        "ts": "2026-08-25T19:00:00",
+        "views": 366775,
+        "avg_views": 2767.4690860215055,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-05T12:00:00",
+        "views": 359845,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-05T11:00:00",
+        "views": 349380,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-05T09:00:00",
+        "views": 341056,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-04T16:00:00",
+        "views": 340791,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-05T10:00:00",
+        "views": 334023,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-25T23:00:00",
+        "views": 322874,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-04T17:00:00",
+        "views": 256892,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-04T15:00:00",
+        "views": 246069,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-08-05T08:00:00",
+        "views": 232278,
+        "avg_views": 68534.01612903226,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Dolly_Parton",
+        "ts": "2026-08-25T20:00:00",
+        "views": 162861,
+        "avg_views": 2767.4690860215055,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Tim_Curry",
+        "ts": "2026-08-26T17:00:00",
+        "views": 146519,
+        "avg_views": 1303.1854838709678,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Hayden_Panettiere",
+        "ts": "2026-08-17T04:00:00",
+        "views": 106687,
+        "avg_views": 2346.180107526882,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Dolly_Parton",
+        "ts": "2026-08-25T21:00:00",
+        "views": 105186,
+        "avg_views": 2767.4690860215055,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Hayden_Panettiere",
+        "ts": "2026-08-17T05:00:00",
+        "views": 90373,
+        "avg_views": 2346.180107526882,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Tim_Curry",
+        "ts": "2026-08-26T16:00:00",
+        "views": 84995,
+        "avg_views": 1303.1854838709678,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Tim_Curry",
+        "ts": "2026-08-26T18:00:00",
+        "views": 78818,
+        "avg_views": 1303.1854838709678,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Dolly_Parton",
+        "ts": "2026-08-25T22:00:00",
+        "views": 77452,
+        "avg_views": 2767.4690860215055,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "ts",
+      "type": "temporal",
+      "title": "Spike hour"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "news_match",
+      "type": "nominal",
+      "sort": [
+        "near an ITN edit",
+        "no ITN edit nearby",
+        "no ITN data for this hour"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "page_title"
+      },
+      {
+        "field": "ts"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "hours_from_nearest_news"
+      }
+    ]
+  },
+  "title": "q2_spikes_news"
+}

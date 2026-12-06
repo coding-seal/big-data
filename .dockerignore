@@ -3,6 +3,7 @@
 .direnv
 data/
 logs/
+results/
 __pycache__/
 *.pyc
 .venv/

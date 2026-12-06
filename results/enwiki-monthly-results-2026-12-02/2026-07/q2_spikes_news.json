@@ -1,0 +1,206 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-07-03T16:00:00",
+        "views": 266714,
+        "avg_views": 75951.46774193548,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-07-16T04:00:00",
+        "views": 254831,
+        "avg_views": 75951.46774193548,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-07-17T15:00:00",
+        "views": 241634,
+        "avg_views": 75951.46774193548,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-07-03T17:00:00",
+        "views": 235316,
+        "avg_views": 75951.46774193548,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Main_Page",
+        "ts": "2026-07-03T18:00:00",
+        "views": 230687,
+        "avg_views": 75951.46774193548,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Assassination_of_Inejir\u014d_Asanuma",
+        "ts": "2026-07-10T21:00:00",
+        "views": 70100,
+        "avg_views": 102.76144244105409,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "OhnePixel",
+        "ts": "2026-07-03T10:00:00",
+        "views": 68100,
+        "avg_views": 104.17073170731707,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "State-owned_enterprise",
+        "ts": "2026-07-07T10:00:00",
+        "views": 58388,
+        "avg_views": 105.59892328398385,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Cape_Verde",
+        "ts": "2026-07-04T01:00:00",
+        "views": 58000,
+        "avg_views": 712.9690860215054,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "2026_FIFA_World_Cup",
+        "ts": "2026-07-19T23:00:00",
+        "views": 56248,
+        "avg_views": 5959.590053763441,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "MDN_Web_Docs",
+        "ts": "2026-07-29T13:00:00",
+        "views": 53012,
+        "avg_views": 130.49271844660194,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Sam_Neill",
+        "ts": "2026-07-13T07:00:00",
+        "views": 51533,
+        "avg_views": 984.6075268817204,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Sam_Neill",
+        "ts": "2026-07-13T08:00:00",
+        "views": 37748,
+        "avg_views": 984.6075268817204,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Kevin_Keegan",
+        "ts": "2026-07-20T15:00:00",
+        "views": 37302,
+        "avg_views": 293.3037634408602,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Lindsey_Graham",
+        "ts": "2026-07-12T07:00:00",
+        "views": 37081,
+        "avg_views": 1281.744623655914,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Cape_Verde",
+        "ts": "2026-07-04T00:00:00",
+        "views": 36246,
+        "avg_views": 712.9690860215054,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Lindsey_Graham",
+        "ts": "2026-07-12T08:00:00",
+        "views": 35556,
+        "avg_views": 1281.744623655914,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Erling_Haaland",
+        "ts": "2026-07-05T23:00:00",
+        "views": 34087,
+        "avg_views": 1766.263440860215,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Arthur_Fery",
+        "ts": "2026-07-08T17:00:00",
+        "views": 33508,
+        "avg_views": 486.5910931174089,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      },
+      {
+        "page_title": "Bonnie_Tyler",
+        "ts": "2026-07-09T10:00:00",
+        "views": 31947,
+        "avg_views": 603.4422043010753,
+        "hours_from_nearest_news": null,
+        "news_match": "no ITN edit nearby"
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "ts",
+      "type": "temporal",
+      "title": "Spike hour"
+    },
+    "y": {
+      "field": "views",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "news_match",
+      "type": "nominal",
+      "sort": [
+        "near an ITN edit",
+        "no ITN edit nearby",
+        "no ITN data for this hour"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "page_title"
+      },
+      {
+        "field": "ts"
+      },
+      {
+        "field": "views"
+      },
+      {
+        "field": "avg_views"
+      },
+      {
+        "field": "hours_from_nearest_news"
+      }
+    ]
+  },
+  "title": "q2_spikes_news"
+}
