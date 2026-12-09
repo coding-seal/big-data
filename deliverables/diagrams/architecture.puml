@@ -1,0 +1,19 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+skinparam componentStyle rectangle
+left to right direction
+
+cloud "Wikimedia\ndumps" as dumps
+database "Bronze\nraw files" as bronze
+database "Silver\nParquet tables" as silver
+artifact "Gold\nVega-Lite JSON" as gold
+component "Question modules\nQ1...Q5" as questions
+
+dumps --> bronze : download
+bronze --> silver : parse + normalize
+silver --> questions : required tables
+questions --> gold : aggregate + encode
+gold --> "Static site" : render
+@enduml

@@ -11,10 +11,6 @@ __pycache__/
 *.pyc
 .venv/
 
-# PoC data (re-downloadable from Wikimedia, not source-controlled)
-poc/data/
 
-# Run logs. The documented way to launch a long job redirects into logs/
-# (see .agents/skills/running-pipeline-jobs), so these accumulate from
-# normal use.
 logs/
+task/

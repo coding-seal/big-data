@@ -1,0 +1,48 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+hide methods
+left to right direction
+
+class pageviews_fact <<fact>> {
+  wiki
+  page_title
+  ts
+  views
+  date
+  hour
+}
+class page_dim <<dimension>> {
+  page_id <<PK>>
+  page_title
+  namespace
+  length
+  is_redirect
+}
+class redirect_dim <<dimension>> {
+  from_title <<PK>>
+  to_page_id <<FK>>
+  to_title
+}
+class category_dim <<dimension>> {
+  page_id <<FK>>
+  category
+}
+class revision_dim <<dimension>> {
+  page_id <<PK, FK>>
+  revision_count
+  first_edit_ts
+  last_edit_ts
+}
+class itn_edit_fact <<fact>> {
+  event_timestamp
+  event_comment
+  revision_text_bytes_diff
+}
+
+pageviews_fact ..> redirect_dim : page_title / from_title
+redirect_dim --> page_dim : to_page_id
+page_dim "1" -- "0..*" category_dim
+page_dim "1" -- "0..1" revision_dim
+@enduml
